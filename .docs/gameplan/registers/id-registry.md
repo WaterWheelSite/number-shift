@@ -2,95 +2,116 @@
 
 Every entity ID in the package, its owning file and status (`Planned` / `Specified` / `Tested` / `Blocked`). ID formats are owned by the module that defines the entity; every ID is assigned explicitly and no placeholder IDs are used. Updated after every gate/batch.
 
-Snapshot: Gate 1 (2026-12-21) · Package version 0.1.0.
+Snapshot: final design package (Gate 1 + Gate 2 + Gate 3 + Gate 5 + Gate 6 assessment), 2026-12-21 · Package version 1.0.0.
 
-## 1. Chapters, characters, rooms
+**Global status:** All design IDs are `Specified` (defined in owning files, consistent across package). **No ID is `Tested`** — no build or test run exists (`HOLD`). `TEMP-ASSET-*` exist only in the prototype plan. `Planned` appears only where a verification artefact (POL/LIC legal review, build outputs) is still pending; those are marked in the owning register.
 
-| ID | Name | Owner file | Status | Notes |
+### 1. Chapters, characters and rooms
+
+| Family | Count | IDs | Owning file | Status |
 |---|---|---|---|---|
-| `CHP-01` | The Missing Zero — Remainder Reach | `narrative.md` (Planned) | Planned | FACT-USER chapter title; region name proposed (Gate 3) |
-| `CHP-02` | The Divided Numbers — The Divided Isles | `narrative.md` (Planned) | Planned | FACT-USER chapter title; meets One, Two, Three |
-| `CHP-03` | The Impossible Equation — The Unproven Deep | `narrative.md` (Planned) | Planned | FACT-USER chapter title; The Sum; hidden identity |
-| `CHP-04` | Beyond Infinity — The Origin Lattice | `narrative.md` (Planned) | Planned | FACT-USER chapter title; final choice + epilogues |
-| `CH-01` | Zero | `narrative.md` (Planned) | Planned | Protagonist; FACT-USER; he/him per brief |
-| `CH-02` | One | `narrative.md` (Planned) | Planned | Lonely, independent; proposed gift **Solo** (ASM-016) |
-| `CH-03` | Two | `narrative.md` (Planned) | Planned | Twin-like, duplicates; proposed gift **Twin Echo** (ASM-016) |
-| `CH-04` | Three | `narrative.md` (Planned) | Planned | Playful combinations; proposed gift **Twist** (ASM-016) |
-| `CH-05` | The Sum | `narrative.md` (Planned) | Planned | Proposed caretaker/friendly antagonist (DEC-007; OQ-011) |
-| `LVL-01-01` | The First Step | `levels.md` (Planned) | Planned | Ch1 · Tutorial/Tutorial · Shift + Spanbridge |
-| `LVL-01-02` | A Door with a Number | `levels.md` (Planned) | Planned | Ch1 · Easy/Standard · Zero Reset + Null Door |
-| `LVL-01-03` | Where Nothing Stands | `levels.md` (Planned) | Planned | Ch1 · Easy/Standard · Null Projection |
-| `LVL-01-04` | The Bridge That Isn't There | `levels.md` (Planned) | Planned | Ch1 · Easy/Story · full sample |
-| `LVL-01-05` | Feather and Stone | `levels.md` (Planned) | Planned | Ch1 · Easy/Standard · Ballast + Gravity Glyph |
-| `LVL-01-06` | A Place to Stand | `levels.md` (Planned) | Planned | Ch1 · Easy/Finale · full sample |
-| `LVL-02-01` | The Addition Gate | `levels.md` (Planned) | Planned | Ch2 · Easy/Tutorial · Combine Seal; meet One |
-| `LVL-02-02` | Standing Alone | `levels.md` (Planned) | Planned | Ch2 · Easy/Standard · Bound Link + Solo |
-| `LVL-02-03` | Two of a Kind | `levels.md` (Planned) | Planned | Ch2 · Medium/Story · full sample; meet Two, Twin Echo |
-| `LVL-02-04` | Three's Playground | `levels.md` (Planned) | Planned | Ch2 · Medium/Standard · Weave Seal + Twist; meet Three |
-| `LVL-02-05` | The Quiet Gallery | `levels.md` (Planned) | Planned | Ch2 · Easy/Relief |
-| `LVL-02-06` | The Divided Equation | `levels.md` (Planned) | Planned | Ch2 · Medium/Finale · full sample |
-| `LVL-03-01` | The Broken Staircase | `levels.md` (Planned) | Planned | Ch3 · Medium/Tutorial · Mend Frame SUM |
-| `LVL-03-02` | The Moving Step | `levels.md` (Planned) | Planned | Ch3 · Medium/Standard · Shuttle |
-| `LVL-03-03` | Keeping Time | `levels.md` (Planned) | Planned | Ch3 · Medium/Standard · Pulse Gate + Tempo sync |
-| `LVL-03-04` | The Clockwork Choir | `levels.md` (Planned) | Planned | Ch3 · Hard/Story · full sample |
-| `LVL-03-05` | A Moment of Quiet | `levels.md` (Planned) | Planned | Ch3 · Easy/Relief |
-| `LVL-03-06` | The Sum's Audit | `levels.md` (Planned) | Planned | Ch3 · Hard/Finale |
-| `LVL-04-01` | The Tenth Place | `levels.md` (Planned) | Planned | Ch4 · Medium/Tutorial · Carry Sum |
-| `LVL-04-02` | Twin Currents | `levels.md` (Planned) | Planned | Ch4 · Hard/Standard |
-| `LVL-04-03` | The Weaver's Loom | `levels.md` (Planned) | Planned | Ch4 · Hard/Standard · full sample |
-| `LVL-04-04` | The Long Gallery | `levels.md` (Planned) | Planned | Ch4 · Easy/Relief |
-| `LVL-04-05` | The Last Mechanism | `levels.md` (Planned) | Planned | Ch4 · Hard/Standard |
-| `LVL-04-06` | Beyond Infinity | `levels.md` (Planned) | Planned | Ch4 · Expert/Finale · full sample; final choice |
+| Chapters | 4 | `CHP-01`, `CHP-02`, `CHP-03`, `CHP-04` | narrative.md | Specified (design) |
+| Characters | 5 | `CH-01`, `CH-02`, `CH-03`, `CH-04`, `CH-05` | narrative.md | Specified (design) |
+| Rooms | 24 | `LVL-01-01`, `LVL-01-02`, `LVL-01-03`, `LVL-01-04`, `LVL-01-05`, `LVL-01-06`, `LVL-02-01`, `LVL-02-02`, `LVL-02-03`, `LVL-02-04`, `LVL-02-05`, `LVL-02-06`, `LVL-03-01`, `LVL-03-02`, `LVL-03-03`, `LVL-03-04`, `LVL-03-05`, `LVL-03-06`, `LVL-04-01`, `LVL-04-02`, `LVL-04-03`, `LVL-04-04`, `LVL-04-05`, `LVL-04-06` | levels.md | Specified (design); LVL-01-04 & LVL-04-06 machine JSON written |
+| Room-local object instance IDs | 1 | `RO-01..RO-09 per room` | levels.md / data/rooms/*.json | Specified (design) — local to each room, not globally unique |
+| Room schema | 1 | `room-schema/1` | levels.md §3 | Specified (design) |
 
-## 2. Mechanics, objects, controls (planned ranges)
+### 2. Mechanics, objects, controls, tutorials
 
-| Family | Range / IDs | Owner file (planned) | Status | Notes |
+| Family | Count | IDs | Owning file | Status |
 |---|---|---|---|---|
-| Mechanics | `MECH-001`..`MECH-020` | `mechanics.md` | Planned | 001 Number Shift · 002 Zero Reset · 003 Spanbridge · 004 Null Door · 005 Null Projection · 006 Ballast/Gravity · 007 Combine Seal · 008 Bound Link · 009 One's Solo · 010 Two's Twin Echo · 011 Three's Twist & Weave Seal · 012 Mend Frame & Reconstruction · 013 Shuttle & Speed · 014 Pulse Gate & Tempo · 015 Carry Sum · 016 Safe-Revert · 017 Undo/Reset/Restart · 018 Hints · 019 Story Beats & Final Choice · 020 Number Journal |
-| Objects | `OBJ-001`..`OBJ-020` | `mechanics.md` | Planned | 001 Zero · 002 Spanbridge · 003 Ballast Platform · 004 Gravity Glyph · 005 Null Door · 006 Combine Seal · 007 Weave Seal · 008 Twist Dial · 009 Null Projection · 010 Mend Frame · 011 Fracture Region · 012 Shuttle · 013 Pulse Gate · 014 Tempo Glyph · 015 Bound Link · 016 Solo Crest · 017 Twin Frame · 018 Twin Echo · 019 Exit Gate · 020 Origin Socket |
-| Controls | `CTRL-01`..`CTRL-14` | `mechanics.md` | Planned | Move, Select, Shift −, Shift +, Zero Reset, Interact, Deselect, Undo, Reset, Hint, Pause, Skip story, Journal/Map, Settings |
-| Tutorial prompts | `TUT-001`..`TUT-015` | `mechanics.md` / `screens-and-ui.md` | Planned | First 10 rooms + new mechanic prompts |
-| Room schema | `room-schema/1` | `levels.md` | Planned | Data files `data/rooms/LVL-01-04.json`, `LVL-04-06.json` |
+| Mechanics | 20 | `MECH-001`, `MECH-002`, `MECH-003`, `MECH-004`, `MECH-005`, `MECH-006`, `MECH-007`, `MECH-008`, `MECH-009`, `MECH-010`, `MECH-011`, `MECH-012`, `MECH-013`, `MECH-014`, `MECH-015`, `MECH-016`, `MECH-017`, `MECH-018`, `MECH-019`, `MECH-020` | mechanics.md §9 | Specified (design) |
+| Objects | 20 | `OBJ-001`, `OBJ-002`, `OBJ-003`, `OBJ-004`, `OBJ-005`, `OBJ-006`, `OBJ-007`, `OBJ-008`, `OBJ-009`, `OBJ-010`, `OBJ-011`, `OBJ-012`, `OBJ-013`, `OBJ-014`, `OBJ-015`, `OBJ-016`, `OBJ-017`, `OBJ-018`, `OBJ-019`, `OBJ-020` | mechanics.md §4 | Specified (design) |
+| Controls | 14 | `CTRL-01`, `CTRL-02`, `CTRL-03`, `CTRL-04`, `CTRL-05`, `CTRL-06`, `CTRL-07`, `CTRL-08`, `CTRL-09`, `CTRL-10`, `CTRL-11`, `CTRL-12`, `CTRL-13`, `CTRL-14` | mechanics.md §2 | Specified (design) |
+| Tutorial prompts | 15 | `TUT-001`, `TUT-002`, `TUT-003`, `TUT-004`, `TUT-005`, `TUT-006`, `TUT-007`, `TUT-008`, `TUT-009`, `TUT-010`, `TUT-011`, `TUT-012`, `TUT-013`, `TUT-014`, `TUT-015` | mechanics.md §6 | Specified (design) |
+| System states | 14 | `SYS-001`, `SYS-002`, `SYS-003`, `SYS-004`, `SYS-005`, `SYS-006`, `SYS-007`, `SYS-008`, `SYS-009`, `SYS-010`, `SYS-011`, `SYS-012`, `SYS-013`, `SYS-014` | mechanics.md §3.7 | Specified (design) |
 
-## 3. Narrative, rewards, ethics, screens
+### 3. Narrative, rewards, ethics, screens, analytics
 
-| Family | IDs | Owner file (planned) | Status | Notes |
+| Family | Count | IDs | Owning file | Status |
 |---|---|---|---|---|
-| Story beats | `STB-001`..`STB-035` | `narrative.md` | Planned | 35 beats: prologue, 4 openers, 24 room beats, 4 closers, final choice, 2 epilogues |
-| Mystery boxes | `MYS-01`..`MYS-04` | `narrative.md` | Planned | One per chapter, planted → recalled → answered |
-| Reward rows | `DM-001`..`DM-024` | `reward-map.md` | Planned | 24 reward moments |
-| Ethics audit rows | `ETH-001`..`ETH-036` | `ethics-audit.md` | Planned | Full `EQ-01`..`EQ-21` audit |
-| Screens | `SCR-BOOT-01`, `SCR-MENU-01..03`, `SCR-SYS-01..06`, `SCR-PLAY-01..08`, `SCR-TUT-01` (19) | `screens-and-ui.md` | Planned | BOOT-01 Splash/Loading · MENU-01 Main Menu · MENU-02 Equation Map · MENU-03 Number Journal · SYS-01 Pause · SYS-02 Settings · SYS-03 Privacy & Consent · SYS-04 Credits & Licences · SYS-05 Dialog · SYS-06 How to Play · PLAY-01 Room Intro Card · PLAY-02 Gameplay Room + HUD · PLAY-03 Story Beat Overlay · PLAY-04 Room Complete · PLAY-05 Hint Popup · PLAY-06 Final Choice · PLAY-07 Chapter/Epilogue Card · PLAY-08 Companion Gift Card · TUT-01 Tutorial Coach |
-| Analytics events | `ANL-001`..`ANL-028` | `analytics-privacy.md` | Planned | 28 consent-gated events |
+| Chapters' story beats | 35 | `STB-001`, `STB-002`, `STB-003`, `STB-004`, `STB-005`, `STB-006`, `STB-007`, `STB-008`, `STB-009`, `STB-010`, `STB-011`, `STB-012`, `STB-013`, `STB-014`, `STB-015`, `STB-016`, `STB-017`, `STB-018`, `STB-019`, `STB-020`, `STB-021`, `STB-022`, `STB-023`, `STB-024`, `STB-025`, `STB-026`, `STB-027`, `STB-028`, `STB-029`, `STB-030`, `STB-031`, `STB-032`, `STB-033`, `STB-034`, `STB-035` | narrative.md §6 | Specified (design) |
+| Mystery boxes | 4 | `MYS-01`, `MYS-02`, `MYS-03`, `MYS-04` | narrative.md §4 | Specified (design) |
+| Reward map rows | 24 | `DM-001`, `DM-002`, `DM-003`, `DM-004`, `DM-005`, `DM-006`, `DM-007`, `DM-008`, `DM-009`, `DM-010`, `DM-011`, `DM-012`, `DM-013`, `DM-014`, `DM-015`, `DM-016`, `DM-017`, `DM-018`, `DM-019`, `DM-020`, `DM-021`, `DM-022`, `DM-023`, `DM-024` | reward-map.md §2 | Specified (design) |
+| Ethics audit rows | 36 | `ETH-001`, `ETH-002`, `ETH-003`, `ETH-004`, `ETH-005`, `ETH-006`, `ETH-007`, `ETH-008`, `ETH-009`, `ETH-010`, `ETH-011`, `ETH-012`, `ETH-013`, `ETH-014`, `ETH-015`, `ETH-016`, `ETH-017`, `ETH-018`, `ETH-019`, `ETH-020`, `ETH-021`, `ETH-022`, `ETH-023`, `ETH-024`, `ETH-025`, `ETH-026`, `ETH-027`, `ETH-028`, `ETH-029`, `ETH-030`, `ETH-031`, `ETH-032`, `ETH-033`, `ETH-034`, `ETH-035`, `ETH-036` | ethics-audit.md | PASS at design; build re-audit pending |
+| Screens | 19 | `SCR-BOOT-01`, `SCR-MENU-01`, `SCR-MENU-02`, `SCR-MENU-03`, `SCR-SYS-01`, `SCR-SYS-02`, `SCR-SYS-03`, `SCR-SYS-04`, `SCR-SYS-05`, `SCR-SYS-06`, `SCR-PLAY-01`, `SCR-PLAY-02`, `SCR-PLAY-03`, `SCR-PLAY-04`, `SCR-PLAY-05`, `SCR-PLAY-06`, `SCR-PLAY-07`, `SCR-PLAY-08`, `SCR-TUT-01` | screens-and-ui.md §2 | Specified (design) |
+| Analytics events | 28 | `ANL-001`, `ANL-002`, `ANL-003`, `ANL-004`, `ANL-005`, `ANL-006`, `ANL-007`, `ANL-008`, `ANL-009`, `ANL-010`, `ANL-011`, `ANL-012`, `ANL-013`, `ANL-014`, `ANL-015`, `ANL-016`, `ANL-017`, `ANL-018`, `ANL-019`, `ANL-020`, `ANL-021`, `ANL-022`, `ANL-023`, `ANL-024`, `ANL-025`, `ANL-026`, `ANL-027`, `ANL-028` | analytics-privacy.md §2 | Specified (design) |
+| Story choices | 2 | `ANCHOR`, `RENEW` | narrative.md §7 | Specified (design) |
 
-## 4. Art, animation, audio (counts fixed in Gate 3)
+### 4. Visual asset IDs (`AST-*`, 132 IDs → 214 generated image outputs + 6 source-only captures)
 
-| Family | Planned range / note | Owner file (planned) | Status |
-|---|---|---|---|
-| Visual asset IDs | `AST-UI-*`, `AST-MAP-*`, `AST-CHAR-*`, `AST-ENV-*`, `AST-OBJ-*`, `AST-VFX-*`, `AST-STORE-*`, `AST-FONT-*` | `art-assets.md` / `screens-and-ui.md` / `asset-engine.md` | Planned |
-| Animations | `ANM-UI-*`, `ANM-MAP-*`, `ANM-OBJ-*`, `ANM-CHAR-*`, `ANM-VFX-*`, `ANM-PLAY-*`, `ANM-TUT-*`, `ANM-AMB-*`, `ANM-CAM-*` | `animation-audio.md` | Planned |
-| Sound effects | `SFX-UI-*`, `SFX-MAP-*`, `SFX-OBJ-*`, `SFX-CHAR-*`, `SFX-VFX-*`, `SFX-TUT-*` | `animation-audio.md` | Planned |
-| Music | `MUS-001`..`MUS-014` (planned) | `animation-audio.md` | Planned |
-| Haptics | `HAP-001`..`HAP-007` | `animation-audio.md` | Planned |
-| Prototype placeholders | `TEMP-ASSET-001`..`TEMP-ASSET-020` | `test-notes.md` | Planned — prototype only, none ship |
+| Family | Count | IDs | Owning file | Status |
+|---|---|---|---|---|
+| AST — UI (33 IDs / 87 outputs) | 33 | `AST-UI-001`, `AST-UI-002`, `AST-UI-003`, `AST-UI-004`, `AST-UI-005`, `AST-UI-006`, `AST-UI-007`, `AST-UI-008`, `AST-UI-009`, `AST-UI-010`, `AST-UI-011`, `AST-UI-012`, `AST-UI-013`, `AST-UI-014`, `AST-UI-015`, `AST-UI-016`, `AST-UI-017`, `AST-UI-018`, `AST-UI-019`, `AST-UI-020`, `AST-UI-021`, `AST-UI-022`, `AST-UI-023`, `AST-UI-024`, `AST-UI-025`, `AST-UI-026`, `AST-UI-027`, `AST-UI-028`, `AST-UI-029`, `AST-UI-030`, `AST-UI-031`, `AST-UI-032`, `AST-UI-033` | art-assets.md / asset-engine.md | Specified (design); not produced |
+| AST — MAP (9 IDs / 19 outputs) | 9 | `AST-MAP-001`, `AST-MAP-002`, `AST-MAP-003`, `AST-MAP-004`, `AST-MAP-005`, `AST-MAP-006`, `AST-MAP-007`, `AST-MAP-008`, `AST-MAP-009` | art-assets.md / asset-engine.md | Specified (design); not produced |
+| AST — CHAR portraits (5 IDs / 5 outputs) | 5 | `AST-CHAR-001`, `AST-CHAR-002`, `AST-CHAR-003`, `AST-CHAR-004`, `AST-CHAR-005` | art-assets.md / asset-engine.md | Specified (design); not produced |
+| AST — ENV (24 IDs / 24 outputs) | 24 | `AST-ENV-001`, `AST-ENV-002`, `AST-ENV-003`, `AST-ENV-004`, `AST-ENV-005`, `AST-ENV-006`, `AST-ENV-007`, `AST-ENV-008`, `AST-ENV-009`, `AST-ENV-010`, `AST-ENV-011`, `AST-ENV-012`, `AST-ENV-013`, `AST-ENV-014`, `AST-ENV-015`, `AST-ENV-016`, `AST-ENV-017`, `AST-ENV-018`, `AST-ENV-019`, `AST-ENV-020`, `AST-ENV-021`, `AST-ENV-022`, `AST-ENV-023`, `AST-ENV-024` | art-assets.md / asset-engine.md | Specified (design); not produced |
+| AST — OBJ (36 IDs / 36 outputs) | 36 | `AST-OBJ-001`, `AST-OBJ-002`, `AST-OBJ-003`, `AST-OBJ-004`, `AST-OBJ-005`, `AST-OBJ-006`, `AST-OBJ-007`, `AST-OBJ-008`, `AST-OBJ-009`, `AST-OBJ-010`, `AST-OBJ-011`, `AST-OBJ-012`, `AST-OBJ-013`, `AST-OBJ-014`, `AST-OBJ-015`, `AST-OBJ-016`, `AST-OBJ-017`, `AST-OBJ-018`, `AST-OBJ-019`, `AST-OBJ-020`, `AST-OBJ-021`, `AST-OBJ-022`, `AST-OBJ-023`, `AST-OBJ-024`, `AST-OBJ-025`, `AST-OBJ-026`, `AST-OBJ-027`, `AST-OBJ-028`, `AST-OBJ-029`, `AST-OBJ-030`, `AST-OBJ-031`, `AST-OBJ-032`, `AST-OBJ-033`, `AST-OBJ-034`, `AST-OBJ-035`, `AST-OBJ-036` | art-assets.md / asset-engine.md | Specified (design); not produced |
+| AST — VFX (15 IDs / 15 outputs) | 15 | `AST-VFX-001`, `AST-VFX-002`, `AST-VFX-003`, `AST-VFX-004`, `AST-VFX-005`, `AST-VFX-006`, `AST-VFX-007`, `AST-VFX-008`, `AST-VFX-009`, `AST-VFX-010`, `AST-VFX-011`, `AST-VFX-012`, `AST-VFX-013`, `AST-VFX-014`, `AST-VFX-015` | art-assets.md / asset-engine.md | Specified (design); not produced |
+| AST — TUT (3 IDs / 3 outputs) | 3 | `AST-TUT-001`, `AST-TUT-002`, `AST-TUT-003` | art-assets.md / asset-engine.md | Specified (design); not produced |
+| AST — STORE generated (5 IDs / 5 outputs) | 5 | `AST-STORE-001`, `AST-STORE-002`, `AST-STORE-003`, `AST-STORE-004`, `AST-STORE-005` | art-assets.md / release-legal.md | Specified (design); not produced |
+| AST — STORE captured screenshots source-only | 6 | `AST-STORE-011`, `AST-STORE-012`, `AST-STORE-013`, `AST-STORE-014`, `AST-STORE-015`, `AST-STORE-016` | release-legal.md §3.2 | Specified (capture from release build — pending) |
+| AST — FONT source-only | 2 | `AST-FONT-001`, `AST-FONT-002` | art-assets.md / asset-engine.md §7 | Specified (OFL; verify licence at download) |
 
-## 5. Registers and test IDs
+**AST output IDs (per-state outputs, 194):** generated as `<asset-id>-<state>` for multi-state assets and `<asset-id>` for single-output assets; full table with every output ID and prompt is in `asset-engine.md` §2. Output inventory by asset is listed in `art-assets.md` §4. Counts: UI 87 + MAP 19 + CHAR 5 + ENV 24 + OBJ 36 + VFX 15 + TUT 3 + STORE 5 = **194**.
 
-| Family | IDs | Owner file | Status |
-|---|---|---|---|
-| Requirements | `REQ-001`..`REQ-032` | `registers/requirements.md` | Draft (Gate 1 skeleton) |
-| Assumptions | `ASM-001`..`ASM-018` | `registers/assumptions.md` | Open (18) |
-| Decisions | `DEC-001`..`DEC-008` | `registers/decision-log.md` | Recorded (Gate 1) |
-| Open questions | `OQ-001`..`OQ-013` | `registers/open-questions.md` | Open (13) |
-| Risks | `RSK-001`..`RSK-014` | `registers/risk-register.md` | Open (14) |
-| Policy | `POL-001`..`POL-010` | `registers/policy-register.md` | Planned (Gate 3 Batch D) |
-| Licences | `LIC-001`..`LIC-014` | `release-legal.md` | Planned (Gate 3 Batch D) |
-| Tests | `TC-UI-*`, `TC-INP-*`, `TC-GP-*`, `TC-DAT-*`, `TC-TUT-*`, `TC-SAV-*`, `TC-PRG-*`, `TC-PLT-*`, `TC-ERR-*`, `TC-ANI-*`, `TC-AUD-*`, `TC-A11Y-*`, `TC-ANL-*`, `TC-ETH-*`, `TC-PRF-*`, `TC-BLD-*` | `test-notes.md` | Planned (Gate 3 Batch D) |
-| Traceability | Entity rows in `registers/traceability.csv` | `registers/traceability.csv` | Planned (Gate 5) |
+### 5. Animation IDs (`ANM-*`, 138 IDs = 20 generated sheets + 118 procedural)
 
-## 6. Entity families not present (recorded so no ID family is silently missing)
+| Family | Count | IDs | Owning file | Status |
+|---|---|---|---|---|
+| UI animations | 30 | `ANM-UI-001`, `ANM-UI-002`, `ANM-UI-003`, `ANM-UI-004`, `ANM-UI-005`, `ANM-UI-006`, `ANM-UI-007`, `ANM-UI-008`, `ANM-UI-009`, `ANM-UI-010`, `ANM-UI-011`, `ANM-UI-012`, `ANM-UI-013`, `ANM-UI-014`, `ANM-UI-015`, `ANM-UI-016`, `ANM-UI-017`, `ANM-UI-018`, `ANM-UI-019`, `ANM-UI-020`, `ANM-UI-021`, `ANM-UI-022`, `ANM-UI-023`, `ANM-UI-024`, `ANM-UI-025`, `ANM-UI-026`, `ANM-UI-027`, `ANM-UI-028`, `ANM-UI-029`, `ANM-UI-030` | animation-audio.md §1 | Specified (design) |
+| MAP animations | 8 | `ANM-MAP-001`, `ANM-MAP-002`, `ANM-MAP-003`, `ANM-MAP-004`, `ANM-MAP-005`, `ANM-MAP-006`, `ANM-MAP-007`, `ANM-MAP-008` | animation-audio.md §1 | Specified (design) |
+| OBJ animations | 32 | `ANM-OBJ-001`, `ANM-OBJ-002`, `ANM-OBJ-003`, `ANM-OBJ-004`, `ANM-OBJ-005`, `ANM-OBJ-006`, `ANM-OBJ-007`, `ANM-OBJ-008`, `ANM-OBJ-009`, `ANM-OBJ-010`, `ANM-OBJ-011`, `ANM-OBJ-012`, `ANM-OBJ-013`, `ANM-OBJ-014`, `ANM-OBJ-015`, `ANM-OBJ-016`, `ANM-OBJ-017`, `ANM-OBJ-018`, `ANM-OBJ-019`, `ANM-OBJ-020`, `ANM-OBJ-021`, `ANM-OBJ-022`, `ANM-OBJ-023`, `ANM-OBJ-024`, `ANM-OBJ-025`, `ANM-OBJ-026`, `ANM-OBJ-027`, `ANM-OBJ-028`, `ANM-OBJ-029`, `ANM-OBJ-030`, `ANM-OBJ-031`, `ANM-OBJ-032` | animation-audio.md §1 | Specified (design) |
+| CHAR animation sheets (generated) | 20 | `ANM-CHAR-001`, `ANM-CHAR-002`, `ANM-CHAR-003`, `ANM-CHAR-004`, `ANM-CHAR-005`, `ANM-CHAR-006`, `ANM-CHAR-007`, `ANM-CHAR-008`, `ANM-CHAR-009`, `ANM-CHAR-010`, `ANM-CHAR-011`, `ANM-CHAR-012`, `ANM-CHAR-013`, `ANM-CHAR-014`, `ANM-CHAR-015`, `ANM-CHAR-016`, `ANM-CHAR-017`, `ANM-CHAR-018`, `ANM-CHAR-019`, `ANM-CHAR-020` | animation-audio.md §1 / asset-engine.md §3 | Specified (design); not produced |
+| VFX animations | 15 | `ANM-VFX-001`, `ANM-VFX-002`, `ANM-VFX-003`, `ANM-VFX-004`, `ANM-VFX-005`, `ANM-VFX-006`, `ANM-VFX-007`, `ANM-VFX-008`, `ANM-VFX-009`, `ANM-VFX-010`, `ANM-VFX-011`, `ANM-VFX-012`, `ANM-VFX-013`, `ANM-VFX-014`, `ANM-VFX-015` | animation-audio.md §1 | Specified (design) |
+| PLAY animations | 7 | `ANM-PLAY-001`, `ANM-PLAY-002`, `ANM-PLAY-003`, `ANM-PLAY-004`, `ANM-PLAY-005`, `ANM-PLAY-006`, `ANM-PLAY-007` | animation-audio.md §1 | Specified (design) |
+| TUT animations | 6 | `ANM-TUT-001`, `ANM-TUT-002`, `ANM-TUT-003`, `ANM-TUT-004`, `ANM-TUT-005`, `ANM-TUT-006` | animation-audio.md §1 | Specified (design) |
+| AMB ambient loops | 16 | `ANM-AMB-001`, `ANM-AMB-002`, `ANM-AMB-003`, `ANM-AMB-004`, `ANM-AMB-005`, `ANM-AMB-006`, `ANM-AMB-007`, `ANM-AMB-008`, `ANM-AMB-009`, `ANM-AMB-010`, `ANM-AMB-011`, `ANM-AMB-012`, `ANM-AMB-013`, `ANM-AMB-014`, `ANM-AMB-015`, `ANM-AMB-016` | animation-audio.md §1 | Specified (design) |
+| CAM camera animations | 4 | `ANM-CAM-001`, `ANM-CAM-002`, `ANM-CAM-003`, `ANM-CAM-004` | animation-audio.md §1 | Specified (design) |
+| Procedural implementation rows (no generated file) | 118 | `ANM-UI-001`, `ANM-UI-002`, `ANM-UI-003`, `ANM-UI-004`, `ANM-UI-005`, `ANM-UI-006`, `ANM-UI-007`, `ANM-UI-008`, `ANM-UI-009`, `ANM-UI-010`, `ANM-UI-011`, `ANM-UI-012`, `ANM-UI-013`, `ANM-UI-014`, `ANM-UI-015`, `ANM-UI-016`, `ANM-UI-017`, `ANM-UI-018`, `ANM-UI-019`, `ANM-UI-020`, `ANM-UI-021`, `ANM-UI-022`, `ANM-UI-023`, `ANM-UI-024`, `ANM-UI-025`, `ANM-UI-026`, `ANM-UI-027`, `ANM-UI-028`, `ANM-UI-029`, `ANM-UI-030`, `ANM-MAP-001`, `ANM-MAP-002`, `ANM-MAP-003`, `ANM-MAP-004`, `ANM-MAP-005`, `ANM-MAP-006`, `ANM-MAP-007`, `ANM-MAP-008`, `ANM-OBJ-001`, `ANM-OBJ-002`, `ANM-OBJ-003`, `ANM-OBJ-004`, `ANM-OBJ-005`, `ANM-OBJ-006`, `ANM-OBJ-007`, `ANM-OBJ-008`, `ANM-OBJ-009`, `ANM-OBJ-010`, `ANM-OBJ-011`, `ANM-OBJ-012`, `ANM-OBJ-013`, `ANM-OBJ-014`, `ANM-OBJ-015`, `ANM-OBJ-016`, `ANM-OBJ-017`, `ANM-OBJ-018`, `ANM-OBJ-019`, `ANM-OBJ-020`, `ANM-OBJ-021`, `ANM-OBJ-022`, `ANM-OBJ-023`, `ANM-OBJ-024`, `ANM-OBJ-025`, `ANM-OBJ-026`, `ANM-OBJ-027`, `ANM-OBJ-028`, `ANM-OBJ-029`, `ANM-OBJ-030`, `ANM-OBJ-031`, `ANM-OBJ-032`, `ANM-VFX-001`, `ANM-VFX-002`, `ANM-VFX-003`, `ANM-VFX-004`, `ANM-VFX-005`, `ANM-VFX-006`, `ANM-VFX-007`, `ANM-VFX-008`, `ANM-VFX-009`, `ANM-VFX-010`, `ANM-VFX-011`, `ANM-VFX-012`, `ANM-VFX-013`, `ANM-VFX-014`, `ANM-VFX-015`, `ANM-PLAY-001`, `ANM-PLAY-002`, `ANM-PLAY-003`, `ANM-PLAY-004`, `ANM-PLAY-005`, `ANM-PLAY-006`, `ANM-PLAY-007`, `ANM-TUT-001`, `ANM-TUT-002`, `ANM-TUT-003`, `ANM-TUT-004`, `ANM-TUT-005`, `ANM-TUT-006`, `ANM-AMB-001`, `ANM-AMB-002`, `ANM-AMB-003`, `ANM-AMB-004`, `ANM-AMB-005`, `ANM-AMB-006`, `ANM-AMB-007`, `ANM-AMB-008`, `ANM-AMB-009`, `ANM-AMB-010`, `ANM-AMB-011`, `ANM-AMB-012`, `ANM-AMB-013`, `ANM-AMB-014`, `ANM-AMB-015`, `ANM-AMB-016`, `ANM-CAM-001`, `ANM-CAM-002`, `ANM-CAM-003`, `ANM-CAM-004` | animation-audio.md §1 / asset-engine.md §6 | Specified (design) |
+
+### 6. Audio and haptics IDs
+
+| Family | Count | IDs | Owning file | Status |
+|---|---|---|---|---|
+| SFX base IDs (78 base / 122 variant files) | 78 | `SFX-UI-001`, `SFX-UI-002`, `SFX-UI-003`, `SFX-UI-004`, `SFX-UI-005`, `SFX-UI-006`, `SFX-UI-007`, `SFX-UI-008`, `SFX-UI-009`, `SFX-UI-010`, `SFX-UI-011`, `SFX-UI-012`, `SFX-UI-013`, `SFX-UI-014`, `SFX-UI-015`, `SFX-MAP-001`, `SFX-MAP-002`, `SFX-MAP-003`, `SFX-OBJ-001`, `SFX-OBJ-002`, `SFX-OBJ-003`, `SFX-OBJ-004`, `SFX-OBJ-005`, `SFX-OBJ-006`, `SFX-OBJ-007`, `SFX-OBJ-008`, `SFX-OBJ-009`, `SFX-OBJ-010`, `SFX-OBJ-011`, `SFX-OBJ-012`, `SFX-OBJ-013`, `SFX-OBJ-014`, `SFX-OBJ-015`, `SFX-OBJ-016`, `SFX-OBJ-017`, `SFX-OBJ-018`, `SFX-OBJ-019`, `SFX-OBJ-020`, `SFX-OBJ-021`, `SFX-OBJ-022`, `SFX-OBJ-023`, `SFX-OBJ-024`, `SFX-OBJ-025`, `SFX-OBJ-026`, `SFX-OBJ-027`, `SFX-CHAR-001`, `SFX-CHAR-002`, `SFX-CHAR-003`, `SFX-CHAR-004`, `SFX-CHAR-005`, `SFX-CHAR-006`, `SFX-CHAR-007`, `SFX-CHAR-008`, `SFX-CHAR-009`, `SFX-CHAR-010`, `SFX-CHAR-011`, `SFX-CHAR-012`, `SFX-CHAR-013`, `SFX-CHAR-014`, `SFX-CHAR-015`, `SFX-CHAR-016`, `SFX-CHAR-017`, `SFX-CHAR-018`, `SFX-CHAR-019`, `SFX-VFX-001`, `SFX-VFX-002`, `SFX-VFX-003`, `SFX-VFX-004`, `SFX-VFX-005`, `SFX-VFX-006`, `SFX-VFX-007`, `SFX-VFX-008`, `SFX-VFX-009`, `SFX-VFX-010`, `SFX-VFX-011`, `SFX-VFX-012`, `SFX-TUT-001`, `SFX-TUT-002` | animation-audio.md §2.1 / asset-engine.md §4 | Specified (design); not produced |
+| SFX variant files (122) | 122 | `SFX-UI-001-v1`, `SFX-UI-001-v2`, `SFX-UI-001-v3`, `SFX-UI-002-v1`, `SFX-UI-003-v1`, `SFX-UI-004-v1`, `SFX-UI-005-v1`, `SFX-UI-005-v2`, `SFX-UI-006-v1`, `SFX-UI-007-v1`, `SFX-UI-008-v1`, `SFX-UI-008-v2`, `SFX-UI-008-v3`, `SFX-UI-009-v1`, `SFX-UI-010-v1`, `SFX-UI-010-v2`, `SFX-UI-011-v1`, `SFX-UI-012-v1`, `SFX-UI-013-v1`, `SFX-UI-014-v1`, `SFX-UI-015-v1`, `SFX-MAP-001-v1`, `SFX-MAP-001-v2`, `SFX-MAP-002-v1`, `SFX-MAP-003-v1`, `SFX-OBJ-001-v1`, `SFX-OBJ-001-v2`, `SFX-OBJ-002-v1`, `SFX-OBJ-002-v2`, `SFX-OBJ-002-v3`, `SFX-OBJ-003-v1`, `SFX-OBJ-003-v2`, `SFX-OBJ-004-v1`, `SFX-OBJ-004-v2`, `SFX-OBJ-005-v1`, `SFX-OBJ-005-v2`, `SFX-OBJ-006-v1`, `SFX-OBJ-006-v2`, `SFX-OBJ-007-v1`, `SFX-OBJ-007-v2`, `SFX-OBJ-008-v1`, `SFX-OBJ-008-v2`, `SFX-OBJ-009-v1`, `SFX-OBJ-009-v2`, `SFX-OBJ-010-v1`, `SFX-OBJ-011-v1`, `SFX-OBJ-011-v2`, `SFX-OBJ-012-v1`, `SFX-OBJ-013-v1`, `SFX-OBJ-013-v2`, `SFX-OBJ-014-v1`, `SFX-OBJ-015-v1`, `SFX-OBJ-016-v1`, `SFX-OBJ-016-v2`, `SFX-OBJ-017-v1`, `SFX-OBJ-018-v1`, `SFX-OBJ-019-v1`, `SFX-OBJ-019-v2`, `SFX-OBJ-020-v1`, `SFX-OBJ-021-v1`, `SFX-OBJ-022-v1`, `SFX-OBJ-022-v2`, `SFX-OBJ-023-v1`, `SFX-OBJ-023-v2`, `SFX-OBJ-023-v3`, `SFX-OBJ-024-v1`, `SFX-OBJ-025-v1`, `SFX-OBJ-025-v2`, `SFX-OBJ-026-v1`, `SFX-OBJ-026-v2`, `SFX-OBJ-027-v1`, `SFX-OBJ-027-v2`, `SFX-CHAR-001-v1`, `SFX-CHAR-001-v2`, `SFX-CHAR-001-v3`, `SFX-CHAR-002-v1`, `SFX-CHAR-002-v2`, `SFX-CHAR-003-v1`, `SFX-CHAR-003-v2`, `SFX-CHAR-004-v1`, `SFX-CHAR-004-v2`, `SFX-CHAR-005-v1`, `SFX-CHAR-006-v1`, `SFX-CHAR-007-v1`, `SFX-CHAR-007-v2`, `SFX-CHAR-008-v1`, `SFX-CHAR-009-v1`, `SFX-CHAR-009-v2`, `SFX-CHAR-010-v1`, `SFX-CHAR-011-v1`, `SFX-CHAR-011-v2`, `SFX-CHAR-012-v1`, `SFX-CHAR-013-v1`, `SFX-CHAR-013-v2`, `SFX-CHAR-014-v1`, `SFX-CHAR-015-v1`, `SFX-CHAR-015-v2`, `SFX-CHAR-016-v1`, `SFX-CHAR-017-v1`, `SFX-CHAR-017-v2`, `SFX-CHAR-018-v1`, `SFX-CHAR-019-v1`, `SFX-VFX-001-v1`, `SFX-VFX-001-v2`, `SFX-VFX-001-v3`, `SFX-VFX-002-v1`, `SFX-VFX-002-v2`, `SFX-VFX-003-v1`, `SFX-VFX-003-v2`, `SFX-VFX-004-v1`, `SFX-VFX-005-v1`, `SFX-VFX-006-v1`, `SFX-VFX-006-v2`, `SFX-VFX-007-v1`, `SFX-VFX-008-v1`, `SFX-VFX-009-v1`, `SFX-VFX-010-v1`, `SFX-VFX-010-v2`, `SFX-VFX-011-v1`, `SFX-VFX-012-v1`, `SFX-TUT-001-v1`, `SFX-TUT-002-v1` | asset-engine.md §4 | Specified (design); not produced |
+| Music tracks/layers | 16 | `MUS-001`, `MUS-002`, `MUS-003`, `MUS-004`, `MUS-005`, `MUS-006`, `MUS-007`, `MUS-008`, `MUS-009`, `MUS-010`, `MUS-011`, `MUS-012`, `MUS-013`, `MUS-014`, `MUS-015`, `MUS-016` | animation-audio.md §2.2 / asset-engine.md §5 | Specified (design); not produced |
+| Haptic patterns | 7 | `HAP-001`, `HAP-002`, `HAP-003`, `HAP-004`, `HAP-005`, `HAP-006`, `HAP-007` | animation-audio.md §3.1 | Specified (design) |
+
+### 7. Tests, prototype placeholders and traceability
+
+| Family | Count | IDs | Owning file | Status |
+|---|---|---|---|---|
+| Test cases | 118 | `TC-A11Y-001`, `TC-A11Y-002`, `TC-A11Y-003`, `TC-A11Y-004`, `TC-A11Y-005`, `TC-A11Y-006`, `TC-A11Y-007`, `TC-A11Y-008`, `TC-A11Y-009`, `TC-A11Y-010`, `TC-A11Y-011`, `TC-A11Y-012`, `TC-A11Y-013`, `TC-A11Y-014`, `TC-A11Y-015`, `TC-ANI-001`, `TC-ANI-002`, `TC-ANI-003`, `TC-ANI-004`, `TC-ANI-005`, `TC-ANI-006`, `TC-ANI-007`, `TC-ANI-008`, `TC-ANL-001`, `TC-ANL-002`, `TC-ANL-003`, `TC-ANL-004`, `TC-ANL-005`, `TC-ANL-006`, `TC-AUD-001`, `TC-AUD-002`, `TC-AUD-003`, `TC-AUD-004`, `TC-AUD-005`, `TC-AUD-006`, `TC-AUD-007`, `TC-AUD-008`, `TC-AUD-009`, `TC-AUD-010`, `TC-AUD-011`, `TC-AUD-012`, `TC-BLD-001`, `TC-DAT-001`, `TC-DAT-002`, `TC-DAT-003`, `TC-ERR-001`, `TC-ETH-001`, `TC-ETH-002`, `TC-ETH-003`, `TC-GP-001`, `TC-GP-002`, `TC-GP-003`, `TC-GP-004`, `TC-GP-005`, `TC-GP-006`, `TC-GP-007`, `TC-GP-008`, `TC-GP-009`, `TC-GP-010`, `TC-GP-011`, `TC-GP-012`, `TC-GP-013`, `TC-GP-014`, `TC-GP-015`, `TC-GP-016`, `TC-GP-017`, `TC-GP-018`, `TC-GP-019`, `TC-GP-020`, `TC-GP-021`, `TC-GP-022`, `TC-GP-023`, `TC-GP-024`, `TC-GP-025`, `TC-GP-026`, `TC-INP-001`, `TC-INP-002`, `TC-INP-003`, `TC-INP-004`, `TC-INP-005`, `TC-PLT-001`, `TC-PLT-002`, `TC-PLT-003`, `TC-PLT-004`, `TC-PRF-001`, `TC-PRF-002`, `TC-PRF-003`, `TC-PRF-004`, `TC-PRF-005`, `TC-PRF-006`, `TC-PRG-001`, `TC-PRG-002`, `TC-PRG-003`, `TC-PRG-004`, `TC-SAV-001`, `TC-SAV-002`, `TC-SAV-003`, `TC-SAV-004`, `TC-SAV-005`, `TC-SAV-006`, `TC-TUT-001`, `TC-TUT-002`, `TC-TUT-003`, `TC-TUT-004`, `TC-UI-001`, `TC-UI-002`, `TC-UI-003`, `TC-UI-004`, `TC-UI-005`, `TC-UI-006`, `TC-UI-007`, `TC-UI-008`, `TC-UI-009`, `TC-UI-010`, `TC-UI-011`, `TC-UI-012`, `TC-UI-013`, `TC-UI-014` | test-notes.md §2 | Specified; 0 executed (HOLD) |
+| Prototype placeholder assets | 20 | `TEMP-ASSET-001`, `TEMP-ASSET-002`, `TEMP-ASSET-003`, `TEMP-ASSET-004`, `TEMP-ASSET-005`, `TEMP-ASSET-006`, `TEMP-ASSET-007`, `TEMP-ASSET-008`, `TEMP-ASSET-009`, `TEMP-ASSET-010`, `TEMP-ASSET-011`, `TEMP-ASSET-012`, `TEMP-ASSET-013`, `TEMP-ASSET-014`, `TEMP-ASSET-015`, `TEMP-ASSET-016`, `TEMP-ASSET-017`, `TEMP-ASSET-018`, `TEMP-ASSET-019`, `TEMP-ASSET-020` | test-notes.md §5 / art-assets.md §5 | Prototype only; must be 0 in release |
+| P0 smoke list | 1 | `12 P0 cases listed in test-notes.md §3` | test-notes.md §3 | Specified |
+
+### 8. Registers and governance IDs
+
+| Family | Count | IDs | Owning file | Status |
+|---|---|---|---|---|
+| Requirements | 32 | `REQ-001`, `REQ-002`, `REQ-003`, `REQ-004`, `REQ-005`, `REQ-006`, `REQ-007`, `REQ-008`, `REQ-009`, `REQ-010`, `REQ-011`, `REQ-012`, `REQ-013`, `REQ-014`, `REQ-015`, `REQ-016`, `REQ-017`, `REQ-018`, `REQ-019`, `REQ-020`, `REQ-021`, `REQ-022`, `REQ-023`, `REQ-024`, `REQ-025`, `REQ-026`, `REQ-027`, `REQ-028`, `REQ-029`, `REQ-030`, `REQ-031`, `REQ-032` | registers/requirements.md | Specified (design); not Verified |
+| Assumptions | 18 | `ASM-001`, `ASM-002`, `ASM-003`, `ASM-004`, `ASM-005`, `ASM-006`, `ASM-007`, `ASM-008`, `ASM-009`, `ASM-010`, `ASM-011`, `ASM-012`, `ASM-013`, `ASM-014`, `ASM-015`, `ASM-016`, `ASM-017`, `ASM-018` | registers/assumptions.md | Open (unconfirmed; used as design defaults) |
+| Decisions | 20 | `DEC-001`, `DEC-002`, `DEC-003`, `DEC-004`, `DEC-005`, `DEC-006`, `DEC-007`, `DEC-008`, `DEC-009`, `DEC-010`, `DEC-011`, `DEC-012`, `DEC-013`, `DEC-014`, `DEC-015`, `DEC-016`, `DEC-017`, `DEC-018`, `DEC-019`, `DEC-020` | registers/decision-log.md | Recorded |
+| Open questions | 13 | `OQ-001`, `OQ-002`, `OQ-003`, `OQ-004`, `OQ-005`, `OQ-006`, `OQ-007`, `OQ-008`, `OQ-009`, `OQ-010`, `OQ-011`, `OQ-012`, `OQ-013` | registers/open-questions.md | Open (OQ-001..012 user confirmation, OQ-013 prototype evidence) |
+| Risks | 14 | `RSK-001`, `RSK-002`, `RSK-003`, `RSK-004`, `RSK-005`, `RSK-006`, `RSK-007`, `RSK-008`, `RSK-009`, `RSK-010`, `RSK-011`, `RSK-012`, `RSK-013`, `RSK-014` | registers/risk-register.md | Open with mitigations active |
+| Policy rows | 10 | `POL-001`, `POL-002`, `POL-003`, `POL-004`, `POL-005`, `POL-006`, `POL-007`, `POL-008`, `POL-009`, `POL-010` | registers/policy-register.md | Checked 2026-12-21 (HTTP 200); legal re-verify pending |
+| Licence rows | 14 | `LIC-001`, `LIC-002`, `LIC-003`, `LIC-004`, `LIC-005`, `LIC-006`, `LIC-007`, `LIC-008`, `LIC-009`, `LIC-010`, `LIC-011`, `LIC-012`, `LIC-013`, `LIC-014` | release-legal.md §5.4 | Planned/verified pending where noted |
+| Traceability rows | 1 | `170 entity rows in registers/traceability.csv` | registers/traceability.csv | Specified; Tested never claimed |
+
+### 9. Entity families not present (recorded so no ID family is silently missing)
 
 - Economy (`CUR`, `ITEM`, `SHOP`, `IAP`, `AD`): none — not an economy/monetized game under ASM-003.
 - Combat/health/damage IDs: none — no fail state, no enemies.
 - Networking/account/leaderboard IDs: none — single-player, offline.
 - Daily/streak/notification IDs: none — no retention layer.
+
+### 10. Count reconciliation
+
+- AST IDs 132 = UI 33 + MAP 9 + CHAR 5 + ENV 24 + OBJ 36 + VFX 15 + TUT 3 + STORE 5 + FONT 2. Generated visual outputs 194 = 87+19+5+24+36+15+3+5. +20 ANM sheets = 214 image outputs. Source-only captures 6; fonts 2.
+- ANM IDs 138 = UI 30 + MAP 8 + OBJ 32 + CHAR 20 + VFX 15 + PLAY 7 + TUT 6 + AMB 16 + CAM 4. Sheets 20; procedural 118.
+- SFX 78 base = UI 15 + MAP 3 + OBJ 27 + CHAR 19 + VFX 12 + TUT 2; variant files 122. MUS 16. HAP 7.
+- asset-engine generated outputs 352 = 194 AST outputs + 20 sheets + 122 SFX files + 16 MUS. Procedural rows 118; source-only 8 (2 fonts + 6 screenshots).
+- Test cases 118 = UI 14 + INP 5 + GP 26 + DAT 3 + TUT 4 + SAV 6 + PRG 4 + PLT 4 + ERR 1 + ANI 8 + AUD 12 + A11Y 15 + ANL 6 + ETH 3 + PRF 6 + BLD 1.
+- Registers: REQ 32, ASM 18, DEC 20, OQ 13, RSK 14, POL 10, LIC 14.

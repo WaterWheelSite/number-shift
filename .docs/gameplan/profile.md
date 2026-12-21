@@ -10,7 +10,7 @@ Profile version: 1.0 (Gate 1) · Date: 2026-12-21
 - Source material / reference: User brief "Number Shift — The World Between Numbers" (FACT-USER, 2026-12-21). No other source material supplied.
 - Repository: `https://github.com/WaterWheelSite/number-shift` (public, branch `main`, created 2026-12-21; DEC-002). A search of all 76 WaterWheelSite repositories found no existing Number Shift repo (FACT-PROJECT).
 - Profile version: 1.0
-- Status: Gate 1 profile complete; design pending (Checkpoint 1).
+- Status: Gate 1 profile complete (2026-12-21); full Standard design package completed 2026-12-21 (Gates 2, 3, 5 at design; Gate 4/6 `HOLD`). Assumptions `ASM-001..018` remain Open — see `PROGRESS.md`.
 
 ## Experience
 

@@ -38,3 +38,9 @@ Notes:
 - Multiplayer / networking / social: **not requested** in the brief; no network module exists in this skill and none is designed in this package.
 - `BLOCKED`: none at Gate 1. Open items that could change activation: OQ-002 (business model → Monetization and live ops), OQ-001 (platform → Technical architecture and UI budgets), OQ-010 (hazards/fail states → Mechanics failure rules), OQ-003 (preset → package depth).
 - Every `NOT APPLICABLE` reason above is copied into `deliverable-manifest.md` and `GAME-DESIGN.md`.
+
+## Gate 2–6 update note (2026-12-21)
+
+- **Gate 2 reuse audit completed:** `reuse-register.csv` (22 candidates — 18 NEW, 3 REUSE, 1 CONFIGURE) after inspecting 13 WaterWheelSite repos via GitHub API (76 org repos listed). No reusable runtime code/art/audio exists; activation stands unchanged (18 ACTIVE / 5 NOT APPLICABLE / 0 BLOCKED).
+- **Gate 3 design completed** for all 18 active modules (files listed in `deliverable-manifest.md`); `economics`, `simulation`, `AI`, `monetization`, `retention` remain N/A with the reasons above. If OQ-002 or OQ-008 changes the business model or audience, re-run routing and the ethics/consent review.
+- **Gate 4 = `HOLD`** (no prototype/playtest), **Gate 6 = `HOLD`** (verification pending) — see `test-notes.md` §6 and `PROGRESS.md`.

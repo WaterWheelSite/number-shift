@@ -1,28 +1,24 @@
 # Number Shift — The World Between Numbers
 
-Complete game design and build plan for **Number Shift — The World Between Numbers**, a 2.5D story-driven number-shifting puzzle adventure about Zero, a forgotten numeral who can change the value that defines any object, repairing a world made of arithmetic and discovering that zero is the place that makes every other number possible.
+Complete game design and build plan for **Number Shift — The World Between Numbers**, a 2.5D story-driven number-shifting puzzle adventure about **Zero**, a forgotten numeral who can change the value that defines any object, repairing a world made of arithmetic and discovering that zero is the place that makes every other number possible.
 
-This repository holds the design and production package produced with the WaterWheel gameplay design workflow (`/gameplay`, Standard preset) — **design and build plan documents only; no game code or build artifacts**.
+This repository holds the design and production package produced with the WaterWheel gameplay design workflow (`/gameplay`, Standard preset) — **design and build plan documents only; no game code, runtime assets or build artifacts**.
 
-- **Status:** Gate 1 (Profile, Checkpoint 1) complete and awaiting `"continue"` — the full Gate 2–6 design package is not yet written. Assume defaults are listed as open `ASM-001..018` and `OQ-001..013` in the registers.
+- **Status:** Design package complete at Standard depth (Gates 1, 2, 3, 5 PASS at design; Checkpoints 1–3 assessments delivered). **Gate 4 prototype result: `HOLD — awaiting prototype test results`** (`OQ-013`). **Gate 6 release readiness: `HOLD — verification pending`** (11-item verification list). Assumptions `ASM-001..018` remain **Open** (user replied "Continue" without confirming defaults); `OQ-001..012` await user confirmation/override. No build, test, playtest, profiling, age rating, trademark search or legal sign-off is claimed.
 - **Master document:** [`.docs/gameplan/GAME-DESIGN.md`](.docs/gameplan/GAME-DESIGN.md)
-- **Progress, next action and open items:** [`.docs/gameplan/PROGRESS.md`](.docs/gameplan/PROGRESS.md)
+- **Progress, next actions and open items:** [`.docs/gameplan/PROGRESS.md`](.docs/gameplan/PROGRESS.md)
 - **Package root:** `.docs/gameplan/`
 
-## What exists at Checkpoint 1
+## What the package contains
 
-- **Profile and routing:** `profile.md` (game profile, separate classification axes, falsifiable Experience Hypothesis, smallest 2-room prototype), `module-activation.md` (18 ACTIVE / 5 NOT APPLICABLE / 0 BLOCKED).
-- **Registers:** `requirements.md` (32 drafted requirements), `assumptions.md` (18 open), `decision-log.md` (8 Gate 1 decisions), `open-questions.md` (13 open), `risk-register.md` (14 risks), `policy-register.md` (planned rows), `id-registry.md`.
-- **Control:** `GAME-DESIGN.md` (Gate 1 master snapshot), `PROGRESS.md`, `deliverable-manifest.md`.
-
-## Planned after `"continue"` (Gate 2–6)
-
-- **Reuse audit:** `reuse-register.csv`.
-- **Core play and content:** `mechanics.md` (deterministic 28×13 value-law model, 20 mechanics, 20 objects, 14 controls), `levels.md` (4 chapters × 6 rooms = 24 rooms, 8 full samples, `room-schema/1`, JSON examples), `narrative.md` (Zero, One, Two, Three, The Sum; 35 story beats; final choice with two epilogues), `reward-map.md` (24 reward rows), `ethics-audit.md` (full audit).
-- **Presentation:** `screens-and-ui.md` (19 screens), `art-assets.md` (2.5D look, chapter worlds, law-family shapes, asset register), `animation-audio.md` (animation, SFX, music, haptics).
-- **Operations, technical and release:** `analytics-privacy.md`, `technical-plan.md`, `accessibility-localization.md`, `test-notes.md` (test cases + 2-round playtest protocol + honest Gate 4/6 HOLD assessment), `release-legal.md`, `asset-engine.md` (every generated asset prompt; coverage audit).
-- **Registers:** `traceability.csv` and finalised requirements/IDs/decisions/risks.
+- **Profile and routing:** `profile.md` (game profile, separate classification axes, falsifiable Experience Hypothesis, 2-room prototype), `module-activation.md` (18 ACTIVE / 5 NOT APPLICABLE / 0 BLOCKED), `reuse-register.csv` (22 candidates: 18 NEW / 3 REUSE / 1 CONFIGURE).
+- **Core play and content:** `mechanics.md` (deterministic 28×13 integer value-law model, 20 mechanics, 20 objects, 14 controls, 15 tutorial prompts, tick/time-sync rules, Safe-Revert, no-fail), `levels.md` (4 chapters × 6 rooms = 24 rooms, 8 full samples, 16 compact specs, `room-schema/1`, machine examples in `data/rooms/`), `narrative.md` (Zero, One, Two, Three, The Sum; 35 story beats; 4 mystery boxes; final choice ANCHOR/RENEW with two epilogues), `reward-map.md` (5-step colour ladder, 24 reward rows), `ethics-audit.md` (36 rows, all PASS at design, 0 open FIX).
+- **Presentation:** `screens-and-ui.md` (19 screens, tokens, 2.5D look, components, UI/MAP inventory, Unity prefab plan), `art-assets.md` (art direction, 4 chapter worlds, law-family shapes, 132 `AST` IDs → 214 image outputs), `animation-audio.md` (138 animations = 20 generated character sheets + 118 procedural; 78 SFX base / 122 variant files; 16 music tracks/layers; 7 haptics).
+- **Operations, technical and release:** `analytics-privacy.md` (28 consent-gated, default-off, PII-free events), `technical-plan.md` (Unity 6000.3 LTS + URP 2D, pure C# domain shared with headless solver, 19 systems, save v1, budgets, CI, cheats strip), `accessibility-localization.md` (15 measurable rules, English launch), `test-notes.md` (118 test cases, 2-round playtest protocol, prototype scope/placeholders, honest Gate 4/6 `HOLD` outcomes), `release-legal.md` (policy `POL-001..010`, licences `LIC-001..014`, MVP/cut list, roles, milestones M0–M7, budget assumptions, store copy, 18 s video storyboard, 6 screenshot plan, soft launch, 90-day plan, privacy inventory, IP clearance), `asset-engine.md` (mandatory final prompt pack: 352 generated prompts + 118 procedural rows + 8 source-only rows; coverage PASS — zero missing prompts).
+- **Registers:** `requirements.md` (32 Specified at design, 0 Verified), `id-registry.md`, `assumptions.md` (18 Open), `decision-log.md` (20), `open-questions.md` (13 Open), `risk-register.md` (14 Open), `policy-register.md` (10 checked 2026-12-21), `traceability.csv` (170 rows, all `Specified`).
 
 ## Next step
 
-Reply `"continue"` (or `"Keep defaults"`) at Checkpoint 1, or answer OQ-001 (platforms), OQ-002 (business model), OQ-003 (preset), OQ-011 (supporting cast/ending canon) or OQ-012 (companion abilities) first to adjust the defaults before the design package is written.
+1. Review the package and either confirm the assumed defaults (OQ-001..012) or specify changes; this is the build-start gate.
+2. Producer/legal: trademark/similarity search, licence assignments, privacy policy and regional legal review; re-check policy URLs on submission day.
+3. Build team: start **M0** — create the Unity 6000.3 LTS + URP 2D project, CI skeleton and `Tools.DomainHarness`, build the 2-day greybox prototype P1/P2 (`TEMP-ASSET-001..020`), then run the **Round 1 5-player playtest** (`.docs/gameplan/test-notes.md` §4.1) to convert Gate 4 from `HOLD`.

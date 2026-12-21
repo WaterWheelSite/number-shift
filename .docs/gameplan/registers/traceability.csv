@@ -1,0 +1,171 @@
+entity_type,entity_id,requirement_id,design_id,system_id,component_id,asset_or_data_id,test_id,status,evidence
+requirement,REQ-001,REQ-001,mechanics.md §3.5,GAME-RULES-01,ResolveRoom,RoomState / state hash,TC-GP-001;TC-PRF-003,Specified,mechanics.md §3.5/§5; technical-plan.md §4
+requirement,REQ-002,REQ-002,mechanics.md §3.2,GAME-RULES-01,ShiftCommand,AST-UI-005;AST-UI-006;AST-UI-007,TC-GP-002;TC-INP-002,Specified,mechanics.md §2-§3.2
+requirement,REQ-003,REQ-003,mechanics.md §3.2,GAME-RULES-01,ZeroResetCommand,AST-UI-007,TC-GP-003,Specified,mechanics.md §3.2
+requirement,REQ-004,REQ-004,mechanics.md §3.3,GAME-RULES-01,SpanbridgeRule,AST-OBJ-001;AST-OBJ-002,TC-GP-004,Specified,mechanics.md §3.3; levels.md LVL-01-01
+requirement,REQ-005,REQ-005,mechanics.md §3.3,GAME-RULES-01,NullDoorRule,AST-OBJ-005;AST-OBJ-006,TC-GP-005,Specified,mechanics.md §3.3; levels.md LVL-01-02
+requirement,REQ-006,REQ-006,mechanics.md §3.3,GAME-RULES-01,NullProjectionRule,AST-OBJ-012,TC-GP-006,Specified,mechanics.md §3.3; levels.md LVL-01-04
+requirement,REQ-007,REQ-007,mechanics.md §3.3,GAME-RULES-01,BallastRule;GravityGlyphRule,AST-OBJ-003;AST-OBJ-004,TC-GP-007;TC-GP-008;TC-GP-009,Specified,mechanics.md §3.3; levels.md LVL-01-05/01-06
+requirement,REQ-008,REQ-008,mechanics.md §3.3,GAME-RULES-01,CombineSealRule;CarrySumRule,AST-OBJ-007;AST-OBJ-008,TC-GP-010;TC-GP-011,Specified,mechanics.md §3.3; levels.md LVL-02-01/04-01
+requirement,REQ-009,REQ-009,mechanics.md §3.3,GAME-RULES-01,BoundLinkRule;SoloCrestRule,AST-OBJ-021;AST-OBJ-033,TC-GP-014;TC-GP-015,Specified,mechanics.md §3.3; levels.md LVL-02-02
+requirement,REQ-010,REQ-010,mechanics.md §3.3,GAME-RULES-01,TwinEchoRule,AST-OBJ-022;AST-OBJ-023;AST-OBJ-034,TC-GP-016,Specified,mechanics.md §3.3; levels.md LVL-02-03
+requirement,REQ-011,REQ-011,mechanics.md §3.3,GAME-RULES-01,WeaveSealRule;TwistRule,AST-OBJ-009;AST-OBJ-010;AST-OBJ-011,TC-GP-017,Specified,mechanics.md §3.3; levels.md LVL-02-04
+requirement,REQ-012,REQ-012,mechanics.md §3.3,GAME-RULES-01,MendFrameRule;FractureRule,AST-OBJ-013;AST-OBJ-014;AST-OBJ-015;AST-OBJ-035,TC-GP-018,Specified,mechanics.md §3.3; levels.md LVL-03-01/04-03
+requirement,REQ-013,REQ-013,mechanics.md §3.4,GAME-TIME-01,ShuttleMotion,room data LVL-03-02/03-04/03-06/04-05,TC-GP-019,Specified,mechanics.md §3.4
+requirement,REQ-014,REQ-014,mechanics.md §3.4,GAME-TIME-01,PulseGateRule;TempoRule,ANM-OBJ-028;ANM-OBJ-029;ANM-OBJ-030,TC-GP-020,Specified,mechanics.md §3.4
+requirement,REQ-015,REQ-015,levels.md §5.6/§6,GAME-SOLVER-01,Solver;HintGenerator,LVL-03-03;LVL-03-04;LVL-03-06;LVL-04-05,TC-GP-021,Specified,"levels.md §5.6, §6; mechanics.md §3.4 sync table"
+requirement,REQ-016,REQ-016,mechanics.md §3.6,GAME-RULES-01,UndoStack;ResetRoom,AST-UI-020,TC-GP-012;TC-GP-013;TC-UI-006,Specified,mechanics.md §3.6/§7/§8
+requirement,REQ-017,REQ-017,mechanics.md §7,GAME-HINT-01,HintService;AutoAssist,AST-UI-017;SFX-TUT-001;SFX-TUT-002,TC-GP-022;TC-GP-023,Specified,mechanics.md §7
+requirement,REQ-018,REQ-018,levels.md §1,GAME-PROGRESS-01,ProgressService,data/rooms/LVL-01-01..LVL-04-06 (room-schema/1),TC-PRG-001;TC-UI-012,Specified,levels.md §1; narrative.md §3
+requirement,REQ-019,REQ-019,mechanics.md §6,GAME-TUT-01,TutorialCoach,TUT-001..TUT-015,TC-TUT-001;TC-TUT-002;TC-TUT-003;TC-TUT-004,Specified,mechanics.md §6
+requirement,REQ-020,REQ-020,narrative.md §6,GAME-UI-01,StoryOverlay,STB-001..STB-035;Strings/en.json,TC-DAT-003,Specified,narrative.md §6/§8
+requirement,REQ-021,REQ-021,narrative.md §8,GAME-PROGRESS-01,JournalService,SCR-MENU-03,TC-GP-026,Specified,narrative.md §8; screens-and-ui.md SCR-MENU-03
+requirement,REQ-022,REQ-022,screens-and-ui.md §5,GAME-VFX-01,FeedbackService;LawGlyphs,AST-OBJ-027..AST-OBJ-032;AST-UI-020,TC-A11Y-002,Specified,screens-and-ui.md §4-§5; art-assets.md §2
+requirement,REQ-023,REQ-023,accessibility-localization.md §1,GAME-VFX-01,FlashGuard;ReducedMotion,ANM-VFX-001..ANM-VFX-015;ANM-AMB-001..ANM-AMB-016,TC-A11Y-005;TC-A11Y-006,Specified,reward-map.md §1; animation-audio.md §1.4-§1.5
+requirement,REQ-024,REQ-024,animation-audio.md §3,GAME-AUDIO-01,AudioService;SoundOffSubstitutes,SFX-UI/MAP/OBJ/CHAR/VFX/TUT base IDs (78);MUS-001..MUS-016,TC-A11Y-004;TC-AUD-011,Specified,animation-audio.md §2-§3
+requirement,REQ-025,REQ-025,technical-plan.md §3,GAME-SAVE-01,SaveService;AtomicWrite;Migration,save.json (save schema v1),TC-SAV-001;TC-SAV-002;TC-SAV-003;TC-SAV-004;TC-SAV-005;TC-SAV-006,Specified,technical-plan.md §3
+requirement,REQ-026,REQ-026,release-legal.md §5.3,GAME-CORE-01,PremiumBuildAudit,store copy; no ads/IAP systems,TC-ETH-001,Specified,release-legal.md §5.3; ethics-audit.md ETH-001..035
+requirement,REQ-027,REQ-027,analytics-privacy.md §1-§2,GAME-ANALYTICS-01,AnalyticsGate;ConsentStore;OfflineQueue,ANL-001..ANL-028,TC-ANL-001;TC-ANL-002;TC-ANL-003;TC-ANL-004;TC-ANL-005;TC-ANL-006,Specified,analytics-privacy.md §1-§2
+requirement,REQ-028,REQ-028,technical-plan.md §5,GAME-VFX-01,PerfBudgets;QualityTier,budget tables technical-plan.md §5,TC-PRF-001;TC-PRF-002;TC-PRF-003;TC-PRF-004;TC-PRF-005;TC-PRF-006,Specified,technical-plan.md §5; test-notes.md §6.2
+requirement,REQ-029,REQ-029,narrative.md §7,GAME-UI-01,FinalChoiceScreen;Epilogue,SCR-PLAY-06;SCR-PLAY-07;STB-033..STB-035,TC-GP-025;TC-UI-014,Specified,narrative.md §7; screens-and-ui.md SCR-PLAY-06/07
+requirement,REQ-030,REQ-030,levels.md §3,GAME-GRID-01,RoomValidator;Solver;ReplayValidator,data/rooms/LVL-01-04.json;data/rooms/LVL-04-06.json;room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §3/§7
+requirement,REQ-031,REQ-031,accessibility-localization.md §1,GAME-UI-01,AccessibilitySettings;FocusManager;ScreenReaderLabels,AST-UI-031;AST-UI-032;Settings strings,TC-A11Y-007;TC-A11Y-009;TC-A11Y-010;TC-A11Y-012,Specified,accessibility-localization.md §1; screens-and-ui.md §7
+requirement,REQ-032,REQ-032,accessibility-localization.md §2,GAME-UI-01,StringTable;PseudoLocalization,Strings/en.json;AST-FONT-001;AST-FONT-002,TC-UI-009;TC-A11Y-014;TC-DAT-003,Specified,accessibility-localization.md §2
+screen,SCR-BOOT-01,REQ-025;REQ-028,screens-and-ui.md §2 SCR-BOOT-01,GAME-CORE-01,BootScene,AST-UI-021;ANM-UI-027,TC-PRF-004,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-MENU-01,REQ-018;REQ-021;REQ-026,screens-and-ui.md §2 SCR-MENU-01,GAME-UI-01,MainMenuCanvas,AST-UI-001;AST-UI-002;AST-UI-021;MUS-001,TC-UI-001,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-MENU-02,REQ-018;REQ-030,screens-and-ui.md §2 SCR-MENU-02,GAME-UI-01,EquationMapCanvas,AST-MAP-001..AST-MAP-009;MUS-002,TC-UI-012;TC-PRG-001,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-MENU-03,REQ-020;REQ-021,screens-and-ui.md §2 SCR-MENU-03,GAME-UI-01,JournalCanvas,AST-UI-019;AST-UI-026;AST-CHAR-001..005,TC-GP-026,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-SYS-01,REQ-016;REQ-025,screens-and-ui.md §2 SCR-SYS-01,GAME-UI-01,PauseCanvas,AST-UI-011;ANM-UI-011;ANM-UI-012,TC-UI-006,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-SYS-02,REQ-031;REQ-024,screens-and-ui.md §2 SCR-SYS-02,GAME-UI-01,SettingsCanvas,AST-UI-008;AST-UI-009;AST-UI-015,TC-A11Y-012,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-SYS-03,REQ-027,screens-and-ui.md §2 SCR-SYS-03,GAME-CONSENT-01,ConsentCanvas,AST-UI-008;ANM-UI-026,TC-ANL-002,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-SYS-04,REQ-032,screens-and-ui.md §2 SCR-SYS-04,GAME-UI-01,CreditsCanvas,AST-UI-011;LIC-001..LIC-014,TC-DAT-003,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-SYS-05,REQ-025;REQ-031,screens-and-ui.md §2 SCR-SYS-05,GAME-UI-01,DialogCanvas,AST-UI-011;ANM-UI-008,TC-ERR-001,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-SYS-06,REQ-019;REQ-031,screens-and-ui.md §2 SCR-SYS-06,GAME-UI-01,HowToPlayCanvas,AST-UI-033;AST-OBJ-027..032,TC-TUT-003,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-PLAY-01,REQ-018;REQ-019,screens-and-ui.md §2 SCR-PLAY-01,GAME-UI-01,RoomIntroCard,AST-UI-014;ANM-PLAY-006,TC-UI-012,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-PLAY-02,REQ-002;REQ-010;REQ-016;REQ-022;REQ-031,screens-and-ui.md §2 SCR-PLAY-02,GAME-UI-01,GameplayHUDCanvas;ShiftDialUnit,AST-UI-003..AST-UI-007;AST-UI-023;AST-UI-024,TC-UI-007;TC-INP-001,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-PLAY-03,REQ-020;REQ-024,screens-and-ui.md §2 SCR-PLAY-03,GAME-UI-01,StoryOverlay,AST-UI-030;ANM-PLAY-001;ANM-PLAY-002;STB-001..035,TC-DAT-003,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-PLAY-04,REQ-016;REQ-018;REQ-021,screens-and-ui.md §2 SCR-PLAY-04,GAME-UI-01,RoomCompleteCanvas,AST-UI-014;AST-OBJ-035;ANM-PLAY-007,TC-UI-012;TC-ANI-007,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-PLAY-05,REQ-017,screens-and-ui.md §2 SCR-PLAY-05,GAME-HINT-01,HintPopup,AST-UI-011;AST-UI-017;ANM-UI-017,TC-GP-022,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-PLAY-06,REQ-029,screens-and-ui.md §2 SCR-PLAY-06,GAME-UI-01,FinalChoiceCanvas,AST-UI-028;AST-VFX-014;AST-VFX-015;ANM-PLAY-003;ANM-PLAY-004,TC-GP-025;TC-UI-014,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-PLAY-07,REQ-018;REQ-029,screens-and-ui.md §2 SCR-PLAY-07,GAME-UI-01,ChapterCardCanvas,AST-UI-018;ANM-UI-024;ANM-PLAY-005,TC-GP-025;TC-PRG-001,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-PLAY-08,REQ-012;REQ-021,screens-and-ui.md §2 SCR-PLAY-08,GAME-UI-01,GiftCardCanvas,AST-UI-014;AST-UI-027;ANM-UI-020;AST-CHAR-002..004,TC-PRG-002,Specified,screens-and-ui.md §2; test-notes.md §2
+screen,SCR-TUT-01,REQ-019,screens-and-ui.md §2 SCR-TUT-01,GAME-TUT-01,TutorialCoachCanvas,AST-TUT-001..003;AST-UI-029;ANM-TUT-001..006,TC-TUT-001;TC-TUT-004,Specified,screens-and-ui.md §2; test-notes.md §2
+room,LVL-01-01,REQ-018;REQ-030,levels.md §5.1,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-01-01,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §5.1; manual solution verification; machine validation HOLD
+room,LVL-01-02,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-01-02,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-01-03,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-01-03,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-01-04,REQ-018;REQ-030,levels.md §5.2,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-01-04,data/rooms/LVL-01-04.json,TC-DAT-001;TC-DAT-002,Specified,levels.md §5.2; manual solution verification; machine validation HOLD
+room,LVL-01-05,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-01-05,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-01-06,REQ-018;REQ-030,levels.md §5.3,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-01-06,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §5.3; manual solution verification; machine validation HOLD
+room,LVL-02-01,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-02-01,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-02-02,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-02-02,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-02-03,REQ-018;REQ-030,levels.md §5.4,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-02-03,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §5.4; manual solution verification; machine validation HOLD
+room,LVL-02-04,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-02-04,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-02-05,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-02-05,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-02-06,REQ-018;REQ-030,levels.md §5.5,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-02-06,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §5.5; manual solution verification; machine validation HOLD
+room,LVL-03-01,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-03-01,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-03-02,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-03-02,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-03-03,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-03-03,room-schema/1,TC-DAT-001;TC-DAT-002;TC-GP-021,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-03-04,REQ-018;REQ-030,levels.md §5.6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-03-04,room-schema/1,TC-DAT-001;TC-DAT-002;TC-GP-021,Specified,levels.md §5.6; manual solution verification; machine validation HOLD
+room,LVL-03-05,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-03-05,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-03-06,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-03-06,room-schema/1,TC-DAT-001;TC-DAT-002;TC-GP-021,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-04-01,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-04-01,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-04-02,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-04-02,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-04-03,REQ-018;REQ-030,levels.md §5.7,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-04-03,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §5.7; manual solution verification; machine validation HOLD
+room,LVL-04-04,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-04-04,room-schema/1,TC-DAT-001;TC-DAT-002,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-04-05,REQ-018;REQ-030,levels.md §6,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-04-05,room-schema/1,TC-DAT-001;TC-DAT-002;TC-GP-021,Specified,levels.md §6; manual solution verification; machine validation HOLD
+room,LVL-04-06,REQ-018;REQ-030,levels.md §5.8,GAME-GRID-01;GAME-SOLVER-01,RoomDefinition LVL-04-06,data/rooms/LVL-04-06.json,TC-DAT-001;TC-DAT-002,Specified,levels.md §5.8; manual solution verification; machine validation HOLD
+reward,DM-001,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-001,ANM-OBJ-001;SFX-OBJ-001,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-002,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-002,ANM-OBJ-002;ANM-OBJ-003;SFX-OBJ-002,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-003,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-003,ANM-VFX-002;SFX-VFX-002,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-004,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-004,ANM-VFX-003;SFX-VFX-003,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-005,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-005,ANM-OBJ-004;SFX-OBJ-003,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-006,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-006,ANM-OBJ-005;ANM-OBJ-006;ANM-OBJ-008;ANM-OBJ-009;SFX-OBJ-004;SFX-OBJ-006,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-007,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-007,ANM-OBJ-011;ANM-OBJ-013;SFX-OBJ-009;SFX-OBJ-011,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-008,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-008,ANM-OBJ-015;SFX-OBJ-013,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-009,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-009,ANM-OBJ-017;ANM-OBJ-018;SFX-OBJ-015;SFX-OBJ-016,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-010,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-010,ANM-UI-020;AST-UI-027;SFX-CHAR-009;SFX-CHAR-013;SFX-CHAR-017,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-011,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-011,ANM-OBJ-020;SFX-OBJ-018,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-012,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-012,ANM-OBJ-021;SFX-OBJ-019,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-013,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-013,ANM-OBJ-025;ANM-VFX-007;ANM-VFX-008;SFX-OBJ-022;SFX-VFX-006,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-014,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-014,ANM-OBJ-027;SFX-OBJ-025,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-015,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-015,ANM-OBJ-028;ANM-OBJ-030;SFX-OBJ-026,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-016,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-016,ANM-VFX-003;SFX-VFX-003;SFX-CHAR-003,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-017,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-017,ANM-VFX-013;SFX-VFX-011,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-018,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-018,ANM-VFX-014;SFX-OBJ-023,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-019,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-019,ANM-OBJ-031;SFX-OBJ-024,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-020,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-020,ANM-PLAY-007;ANM-VFX-009;SFX-VFX-007;MUS-012,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-021,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-021,ANM-UI-022;SFX-UI-010,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-022,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-022,ANM-UI-017;SFX-TUT-001,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-023,REQ-016;REQ-022,reward-map.md §2,GAME-VFX-01,RewardMoment DM-023,ANM-VFX-010;ANM-MAP-008;SFX-VFX-008;MUS-013,TC-ANI-005,Specified,reward-map.md §1-§3
+reward,DM-024,REQ-029,reward-map.md §2,GAME-VFX-01,RewardMoment DM-024,ANM-VFX-011;ANM-VFX-012;SFX-VFX-009;SFX-VFX-010;MUS-014;MUS-015;MUS-016,TC-ANI-005,Specified,reward-map.md §1-§3
+analytics_event,ANL-001,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,app_open,String keys; no PII,TC-ANL-001;TC-ANL-002,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-002,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,first_open,String keys; no PII,TC-ANL-001;TC-ANL-002,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-003,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,session_start,String keys; no PII,TC-ANL-006,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-004,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,session_end,String keys; no PII,TC-ANL-006,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-005,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,room_start,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-006,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,room_complete,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-007,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,room_quit,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-008,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,chapter_start,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-009,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,chapter_complete,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-010,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,tutorial_step,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-011,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,tutorial_complete,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-012,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,shift_used,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-013,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,zero_reset_used,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-014,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,companion_ability_used,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-015,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,mend_completed,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-016,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,reconstruction_skipped,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-017,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,hint_used,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-018,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,undo_used,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-019,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,reset_used,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-020,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,story_completed,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-021,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,story_skipped,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-022,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,journal_viewed,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-023,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,auto_hint_shown,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-024,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,final_choice_made,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-025,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,epilogue_complete,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-026,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,setting_changed,String keys; no PII,TC-ANL-003,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-027,REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,consent_changed,String keys; no PII,TC-ANL-001;TC-ANL-002,Specified,analytics-privacy.md §1-§2
+analytics_event,ANL-028,REQ-025;REQ-027,analytics-privacy.md §2,GAME-ANALYTICS-01,error_logged,String keys; no PII,TC-ANL-005,Specified,analytics-privacy.md §1-§2
+policy,POL-001,REQ-026;REQ-028,release-legal.md §1,ORG-PIPE-01,Google Play Developer Program Policies,registers/policy-register.md POL-001,TC-ETH-001,Specified,URL checked 2026-12-21 HTTP 200; re-verify on submission day (HOLD)
+policy,POL-002,REQ-026;REQ-028,release-legal.md §1,ORG-PIPE-01,Google Play target API level,registers/policy-register.md POL-002,TC-ETH-001,Specified,URL checked 2026-12-21 HTTP 200; re-verify on submission day (HOLD)
+policy,POL-003,REQ-026;REQ-028,release-legal.md §1,ORG-PIPE-01,Apple App Review Guidelines,registers/policy-register.md POL-003,TC-ETH-001,Specified,URL checked 2026-12-21 HTTP 200; re-verify on submission day (HOLD)
+policy,POL-004,REQ-026;REQ-028,release-legal.md §1,ORG-PIPE-01,IARC age rating questionnaire,registers/policy-register.md POL-004,TC-ETH-001,Specified,URL checked 2026-12-21 HTTP 200; re-verify on submission day (HOLD)
+policy,POL-005,REQ-026;REQ-028,release-legal.md §1,ORG-PIPE-01,Google Play Data safety,registers/policy-register.md POL-005,TC-ETH-001,Specified,URL checked 2026-12-21 HTTP 200; re-verify on submission day (HOLD)
+policy,POL-006,REQ-026;REQ-028,release-legal.md §1,ORG-PIPE-01,Apple App privacy details,registers/policy-register.md POL-006,TC-ETH-001,Specified,URL checked 2026-12-21 HTTP 200; re-verify on submission day (HOLD)
+policy,POL-007,REQ-026;REQ-028,release-legal.md §1,ORG-PIPE-01,Google Play store listing requirements,registers/policy-register.md POL-007,TC-ETH-001,Specified,URL checked 2026-12-21 HTTP 200; re-verify on submission day (HOLD)
+policy,POL-008,REQ-026;REQ-028,release-legal.md §1,ORG-PIPE-01,Apple product page assets,registers/policy-register.md POL-008,TC-ETH-001,Specified,URL checked 2026-12-21 HTTP 200; re-verify on submission day (HOLD)
+policy,POL-009,REQ-026;REQ-028,release-legal.md §1,ORG-PIPE-01,ESRB ratings guide,registers/policy-register.md POL-009,TC-ETH-001,Specified,URL checked 2026-12-21 HTTP 200; re-verify on submission day (HOLD)
+policy,POL-010,REQ-026;REQ-028,release-legal.md §1,ORG-PIPE-01,PEGI age ratings,registers/policy-register.md POL-010,TC-ETH-001,Specified,URL checked 2026-12-21 HTTP 200; re-verify on submission day (HOLD)
+chapter_group,CHP-01,REQ-018;REQ-020,narrative.md §3,GAME-PROGRESS-01,The Missing Zero,STB-001..STB-009;LVL-01-01..LVL-01-06,TC-PRG-001;TC-DAT-003,Specified,narrative.md §3/§6; levels.md §1
+chapter_group,CHP-02,REQ-018;REQ-020,narrative.md §3,GAME-PROGRESS-01,The Divided Numbers,STB-010..STB-017;LVL-02-01..LVL-02-06,TC-PRG-001;TC-DAT-003,Specified,narrative.md §3/§6; levels.md §1
+chapter_group,CHP-03,REQ-018;REQ-020,narrative.md §3,GAME-PROGRESS-01,The Impossible Equation,STB-018..STB-025;LVL-03-01..LVL-03-06,TC-PRG-001;TC-DAT-003,Specified,narrative.md §3/§6; levels.md §1
+chapter_group,CHP-04,REQ-018;REQ-020,narrative.md §3,GAME-PROGRESS-01,Beyond Infinity,STB-026..STB-035;LVL-04-01..LVL-04-06,TC-PRG-001;TC-DAT-003,Specified,narrative.md §3/§6; levels.md §1
+animation_group,ANM-UI,REQ-022;REQ-023,animation-audio.md §1,GAME-UI-01,Button/UI state animation set,ANM-UI-001..ANM-UI-030,TC-ANI-001,Specified,animation-audio.md §1.1-§1.5; asset-engine.md §2-§3/§6
+animation_group,ANM-MAP,REQ-022;REQ-023,animation-audio.md §1,GAME-UI-01,Equation Map animations,ANM-MAP-001..ANM-MAP-008,TC-ANI-004,Specified,animation-audio.md §1.1-§1.5; asset-engine.md §2-§3/§6
+animation_group,ANM-OBJ,REQ-022;REQ-023,animation-audio.md §1,GAME-VFX-01,Gameplay object animations,ANM-OBJ-001..ANM-OBJ-032,TC-ANI-002,Specified,animation-audio.md §1.1-§1.5; asset-engine.md §2-§3/§6
+animation_group,ANM-CHAR,REQ-022;REQ-023,animation-audio.md §1,GAME-VFX-01,Character sprite sheets,ANM-CHAR-001..ANM-CHAR-020,TC-ANI-003,Specified,animation-audio.md §1.1-§1.5; asset-engine.md §2-§3/§6
+animation_group,ANM-VFX,REQ-022;REQ-023,animation-audio.md §1,GAME-VFX-01,Colour combo & feedback VFX,ANM-VFX-001..ANM-VFX-015,TC-ANI-005,Specified,animation-audio.md §1.1-§1.5; asset-engine.md §2-§3/§6
+animation_group,ANM-PLAY,REQ-022;REQ-023,animation-audio.md §1,GAME-UI-01,Story/Complete/Choice overlays,ANM-PLAY-001..ANM-PLAY-007,TC-ANI-007,Specified,animation-audio.md §1.1-§1.5; asset-engine.md §2-§3/§6
+animation_group,ANM-TUT,REQ-022;REQ-023,animation-audio.md §1,GAME-TUT-01,Tutorial coach animations,ANM-TUT-001..ANM-TUT-006,TC-TUT-004,Specified,animation-audio.md §1.1-§1.5; asset-engine.md §2-§3/§6
+animation_group,ANM-AMB,REQ-022;REQ-023,animation-audio.md §1,GAME-CAM-01,16 ambient chapter layer loops,ANM-AMB-001..ANM-AMB-016,TC-ANI-004,Specified,animation-audio.md §1.1-§1.5; asset-engine.md §2-§3/§6
+animation_group,ANM-CAM,REQ-022;REQ-023,animation-audio.md §1,GAME-CAM-01,Camera moves & transitions,ANM-CAM-001..ANM-CAM-004,TC-ANI-004,Specified,animation-audio.md §1.1-§1.5; asset-engine.md §2-§3/§6
+sfx_group,SFX-UI,REQ-024,animation-audio.md §2.1,GAME-AUDIO-01,UI sounds,SFX-UI-001..SFX-UI-015 — see asset-engine.md §4,TC-AUD-001,Specified,animation-audio.md §2.1/§3
+sfx_group,SFX-MAP,REQ-024,animation-audio.md §2.1,GAME-AUDIO-01,Map sounds,SFX-MAP-001..SFX-MAP-003 — see asset-engine.md §4,TC-AUD-001,Specified,animation-audio.md §2.1/§3
+sfx_group,SFX-OBJ,REQ-024,animation-audio.md §2.1,GAME-AUDIO-01,Object action sounds,SFX-OBJ-001..SFX-OBJ-027 — see asset-engine.md §4,TC-AUD-001;TC-AUD-002,Specified,animation-audio.md §2.1/§3
+sfx_group,SFX-CHAR,REQ-024,animation-audio.md §2.1,GAME-AUDIO-01,Character motif sounds,SFX-CHAR-001..SFX-CHAR-019 — see asset-engine.md §4,TC-AUD-001,Specified,animation-audio.md §2.1/§3
+sfx_group,SFX-VFX,REQ-024,animation-audio.md §2.1,GAME-AUDIO-01,Combo & payoff sounds,SFX-VFX-001..SFX-VFX-012 — see asset-engine.md §4,TC-AUD-001;TC-AUD-004,Specified,animation-audio.md §2.1/§3
+sfx_group,SFX-TUT,REQ-024,animation-audio.md §2.1,GAME-AUDIO-01,Tutorial/hint sounds,SFX-TUT-001..SFX-TUT-002 — see asset-engine.md §4,TC-AUD-001,Specified,animation-audio.md §2.1/§3
+music_group,MUS-001..MUS-016,REQ-024,animation-audio.md §2.2,GAME-AUDIO-01,Adaptive chapter music & stingers,MUS-001..MUS-016 — asset-engine.md §5,TC-AUD-003;TC-AUD-006,Specified,animation-audio.md §2.2
+haptic_group,HAP-001..HAP-007,REQ-024;REQ-031,animation-audio.md §3.1,GAME-AUDIO-01,HapticsService,HAP-001..HAP-007,TC-ANI-008;TC-A11Y-011,Specified,animation-audio.md §3.1
+asset_group,AST-UI,REQ-022;REQ-024;REQ-032,art-assets.md §4,ASSETS-01,UI art & interactive states,AST-UI-001..AST-UI-033 (87 outputs),TC-BLD-001;TC-A11Y-001,Specified,art-assets.md §4-§6; asset-engine.md §1/§7
+asset_group,AST-MAP,REQ-022;REQ-024;REQ-032,art-assets.md §4,ASSETS-01,Equation Map art,AST-MAP-001..AST-MAP-009 (19 outputs),TC-BLD-001,Specified,art-assets.md §4-§6; asset-engine.md §1/§7
+asset_group,AST-CHAR,REQ-022;REQ-024;REQ-032,art-assets.md §4,ASSETS-01,Character portraits/sheets,AST-CHAR-001..AST-CHAR-005; ANM-CHAR-001..ANM-CHAR-020,TC-ANI-003,Specified,art-assets.md §4-§6; asset-engine.md §1/§7
+asset_group,AST-ENV,REQ-022;REQ-024;REQ-032,art-assets.md §4,ASSETS-01,Chapter parallax & architecture,AST-ENV-001..AST-ENV-024 (24 outputs),TC-ANI-004,Specified,art-assets.md §4-§6; asset-engine.md §1/§7
+asset_group,AST-OBJ,REQ-022;REQ-024;REQ-032,art-assets.md §4,ASSETS-01,Gameplay object sprites,AST-OBJ-001..AST-OBJ-036 (36 outputs),TC-ANI-002,Specified,art-assets.md §4-§6; asset-engine.md §1/§7
+asset_group,AST-VFX,REQ-022;REQ-024;REQ-032,art-assets.md §4,ASSETS-01,VFX particle textures,AST-VFX-001..AST-VFX-015 (15 outputs),TC-ANI-005,Specified,art-assets.md §4-§6; asset-engine.md §1/§7
+asset_group,AST-STORE,REQ-022;REQ-024;REQ-032,art-assets.md §4,ASSETS-01,Store/launch art,AST-STORE-001..AST-STORE-005; AST-STORE-011..AST-STORE-016,TC-BLD-001;TC-UI-001,Specified,art-assets.md §4-§6; asset-engine.md §1/§7
+asset_group,AST-FONT,REQ-022;REQ-024;REQ-032,art-assets.md §4,ASSETS-01,Sourced OFL fonts,AST-FONT-001; AST-FONT-002,TC-A11Y-014;TC-UI-009,Specified,art-assets.md §4-§6; asset-engine.md §1/§7
+ethics_group,ETH-MECHANICS,REQ-023;REQ-026,ethics-audit.md,GAME-RULES-01,Fair deterministic puzzle rules; premium no-ads/no-IAP,ETH-001;ETH-002;ETH-003;ETH-004;ETH-005;ETH-016;ETH-026;ETH-027,TC-ETH-001,Specified,ethics-audit.md rows PASS at design; build re-audit HOLD
+ethics_group,ETH-ACCESSIBILITY,REQ-023;REQ-024;REQ-031,ethics-audit.md,GAME-UI-01,Accessibility modes & sound-off/reduced-motion/colour-blind,ETH-019;ETH-020;ETH-021;ETH-022;ETH-033;ETH-034,TC-ETH-003;TC-A11Y-004;TC-A11Y-005;TC-A11Y-006,Specified,ethics-audit.md rows PASS at design; a11y tests HOLD
+ethics_group,ETH-NARRATIVE,REQ-020;REQ-029,ethics-audit.md,GAME-UI-01,"Hopeful story, equal final choice, no guilt copy",ETH-006;ETH-024;ETH-025;ETH-028;ETH-029;ETH-036;STB-001..STB-035,TC-ETH-002;TC-GP-025,Specified,ethics-audit.md rows PASS at design; Thank-You Test confirmation pending Round 2
+tutorial_group,TUT-001..TUT-015,REQ-019;REQ-031,mechanics.md §6,GAME-TUT-01,TutorialCoach prompts TUT-001..TUT-015,TUT-001..TUT-015;ANM-TUT-001..ANM-TUT-006;AST-TUT-001..AST-TUT-003,TC-TUT-001;TC-TUT-002;TC-TUT-003;TC-TUT-004,Specified,mechanics.md §6; screens-and-ui.md SCR-TUT-01

@@ -1,0 +1,270 @@
+{
+  "schema": "room-schema/1",
+  "id": "LVL-04-06",
+  "chapter": "CHP-04",
+  "order": 24,
+  "title": "Beyond Infinity",
+  "tier": "Expert",
+  "type": "Finale",
+  "targetIntensity": 5,
+  "grid": {
+    "w": 28,
+    "h": 13,
+    "origin": "bottom-left",
+    "cellPx": 80
+  },
+  "start": {
+    "x": 1,
+    "y": 3
+  },
+  "staticSolids": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      14,
+      6
+    ],
+    [
+      15,
+      6
+    ],
+    [
+      19,
+      6
+    ],
+    [
+      23,
+      6
+    ],
+    [
+      24,
+      6
+    ],
+    [
+      25,
+      6
+    ],
+    [
+      26,
+      6
+    ],
+    [
+      27,
+      6
+    ]
+  ],
+  "objects": [
+    {
+      "id": "RO-01",
+      "type": "null_projection",
+      "control": {
+        "value": 3,
+        "min": 0,
+        "max": 9,
+        "cell": [
+          4,
+          3
+        ]
+      },
+      "ghostCells": [
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "RO-02",
+      "type": "gravity_glyph",
+      "cell": [
+        10,
+        3
+      ],
+      "value": 2,
+      "min": 0,
+      "max": 9
+    },
+    {
+      "id": "RO-03",
+      "type": "ballast_platform",
+      "railX": 13,
+      "yLow": 2,
+      "yHigh": 6,
+      "weight": 8,
+      "min": 0,
+      "max": 9,
+      "plaque": [
+        11,
+        4
+      ]
+    },
+    {
+      "id": "RO-04",
+      "type": "spanbridge",
+      "anchor": [
+        16,
+        6
+      ],
+      "dir": 1,
+      "value": 1,
+      "min": 0,
+      "max": 5,
+      "plaque": [
+        16,
+        7
+      ]
+    },
+    {
+      "id": "RO-05",
+      "type": "twin_frame",
+      "cell": [
+        19,
+        7
+      ],
+      "source": "RO-04",
+      "requiresGift": "two"
+    },
+    {
+      "id": "RO-06",
+      "type": "twin_echo",
+      "source": "RO-04",
+      "frame": "RO-05",
+      "anchor": [
+        20,
+        6
+      ],
+      "dir": 1
+    },
+    {
+      "id": "RO-07",
+      "type": "weave_seal",
+      "cell": [
+        25,
+        7
+      ],
+      "target": 18,
+      "allowedOps": [
+        "+",
+        "×"
+      ],
+      "opStart": "+",
+      "twistDialCell": [
+        25,
+        7
+      ],
+      "requiresGift": "three",
+      "sources": [
+        {
+          "id": "A",
+          "value": 4,
+          "min": 1,
+          "max": 4,
+          "cell": [
+            23,
+            7
+          ]
+        },
+        {
+          "id": "B",
+          "value": 3,
+          "min": 1,
+          "max": 6,
+          "cell": [
+            24,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RO-08",
+      "type": "exit_gate",
+      "cell": [
+        26,
+        7
+      ],
+      "finalChoice": true
+    },
+    {
+      "id": "RO-09",
+      "type": "origin_socket",
+      "cell": [
+        27,
+        7
+      ]
+    }
+  ],
+  "links": [],
+  "goal": {
+    "allOf": [
+      "RO-07.open"
+    ]
+  },
+  "hints": {
+    "tier1": "Stand on the floating platform before you make it light. Then let each number carry you one gap further.",
+    "tier2": "Zero Reset the projection dial; stand on the Ballast Platform and Zero Reset its weight. Set the Spanbridge to 3 and activate the Twin Frame. Twist the Weave Seal to × and make 3 × 6 = 18.",
+    "tier3": "At column 4 press 0. Cross to the ledge and step onto the platform at column 13; select its weight plaque and press 0. Ride up, set the bridge at column 16 to 3 (+ twice), cross, activate the Twin Frame at column 19, cross. At column 23-24 Twist + to ×, set A to 3 (-) and B to 6 (+ three times); enter the Exit."
+  },
+  "intendedSolution": [
+    "Walk to column 4; Zero Reset RO-01: 3 -> 0; Null Projection cells 5..9 become Solid.",
+    "Walk across columns 5..12 to the ledge; step onto RO-03 at column 13 (stand at 13,3).",
+    "Select RO-03's weight plaque at 11,4 and Zero Reset: 8 -> 0; 0 <= G(2), so RO-03 floats to y=6 and carries Zero to 13,7.",
+    "Step to 14,7 and 15,7; select RO-04's plaque at 16,7 and Shift + twice: 1 -> 3; bridge cells 16..18 become Solid.",
+    "Cross 16..19; Interact with the Twin Frame RO-05 at 19,7 (Two's gift) so Twin Echo RO-06 cells 20..22 become Solid.",
+    "Cross 20..22 to the right deck at 23,7.",
+    "Interact with the Twist Dial at RO-07 (25,7): operator + -> × (Three's gift). Shift A (23,7) -1: 4 -> 3; shift B (24,7) +3: 3 -> 6; 3 × 6 = 18, so RO-07 opens.",
+    "Walk through 25,7 and enter the Exit at 26,7; the Final Choice (SCR-PLAY-06) opens; confirm ANCHOR or RENEW to play the epilogue."
+  ],
+  "storyBeat": "STB-032",
+  "music": "MUS-009",
+  "tutorial": [],
+  "expectedTimeSec": 210,
+  "firstTryTargetPct": 58,
+  "accessibilityVariant": "default"
+}

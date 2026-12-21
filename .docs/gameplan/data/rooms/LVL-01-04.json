@@ -1,0 +1,198 @@
+{
+  "schema": "room-schema/1",
+  "id": "LVL-01-04",
+  "chapter": "CHP-01",
+  "order": 4,
+  "title": "The Bridge That Isn't There",
+  "tier": "Easy",
+  "type": "Story",
+  "targetIntensity": 3,
+  "grid": {
+    "w": 28,
+    "h": 13,
+    "origin": "bottom-left",
+    "cellPx": 80
+  },
+  "start": {
+    "x": 2,
+    "y": 3
+  },
+  "staticSolids": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      13,
+      2
+    ],
+    [
+      17,
+      2
+    ],
+    [
+      18,
+      2
+    ],
+    [
+      19,
+      2
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      21,
+      2
+    ],
+    [
+      22,
+      2
+    ],
+    [
+      23,
+      2
+    ],
+    [
+      24,
+      2
+    ],
+    [
+      25,
+      2
+    ],
+    [
+      26,
+      2
+    ],
+    [
+      27,
+      2
+    ]
+  ],
+  "objects": [
+    {
+      "id": "RO-01",
+      "type": "null_projection",
+      "control": {
+        "value": 4,
+        "min": 0,
+        "max": 9,
+        "cell": [
+          5,
+          3
+        ]
+      },
+      "ghostCells": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "RO-02",
+      "type": "spanbridge",
+      "anchor": [
+        14,
+        2
+      ],
+      "dir": 1,
+      "value": 2,
+      "min": 0,
+      "max": 6,
+      "plaque": [
+        14,
+        3
+      ]
+    },
+    {
+      "id": "RO-03",
+      "type": "null_door",
+      "cell": [
+        20,
+        3
+      ],
+      "value": 3,
+      "min": 0,
+      "max": 9
+    },
+    {
+      "id": "RO-04",
+      "type": "exit_gate",
+      "cell": [
+        24,
+        3
+      ]
+    }
+  ],
+  "links": [],
+  "goal": {
+    "allOf": []
+  },
+  "hints": {
+    "tier1": "There is nothing across the first gap. Zero can make a way where nothing is; then count the planks and the door's bars.",
+    "tier2": "Reset the projection dial to 0. Then make the Spanbridge three planks long, and Zero Reset the locked door.",
+    "tier3": "Walk beside the dial at column 5 and press 0. Cross, stop beside the bridge plaque at column 14 and press + once. Cross, stop beside the door at column 20 and press 0. Walk into the Exit."
+  },
+  "intendedSolution": [
+    "Walk to column 4 (reach the dial at 5,3).",
+    "Zero Reset RO-01: 4 -> 0; the Null Projection cells 6..10 become Solid.",
+    "Walk right across columns 5..13 (stop at 13,3).",
+    "Shift RO-02 +1: 2 -> 3 (cells 14..16 become Solid).",
+    "Walk right across 14..19 (stop at 19,3).",
+    "Zero Reset RO-03: 3 -> 0; the Null Door dissolves.",
+    "Walk right through columns 20..24; entering the Exit at 24,3 completes the room."
+  ],
+  "storyBeat": "STB-006",
+  "music": "MUS-003",
+  "tutorial": [],
+  "expectedTimeSec": 85,
+  "firstTryTargetPct": 84,
+  "accessibilityVariant": "default"
+}

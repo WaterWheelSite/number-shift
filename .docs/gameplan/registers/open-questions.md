@@ -1,5 +1,7 @@
 # Open Questions Register
 
+Status after Checkpoint 1 and the full design pass (2026-12-21): the user replied **"Continue"**, which authorised Gates 2–6 on the assumed defaults but did **not** answer OQ-001..OQ-012; those remain **Open** for user confirmation/override. OQ-013 (prototype results) remains **Open** because no build or playtest exists (`test-notes.md` §6.1). Decisions using the assumed defaults are recorded in `decision-log.md` (`DEC-009..020`).
+
 | OQ ID | Question | Why it blocks | Options | Owner | Needed by | Status |
 |---|---|---|---|---|---|---|
 | OQ-001 | Platform targets, orientation and minimum device class: mobile landscape first (iOS/Android) + desktop secondary (assumed), desktop-first, or portrait mobile? | Drives UI layout, input scheme, performance budgets, store/age-rating work and control design. | (a) Mobile landscape touch-first + desktop secondary (ASM-002); (b) Desktop-only (Windows/macOS) mouse/keyboard; (c) Mobile portrait; (d) Console/other. | User | Before Checkpoint 2 | Open |

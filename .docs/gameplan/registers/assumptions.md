@@ -1,6 +1,6 @@
 # Assumptions Register
 
-Every number in this package is a starting value unless labelled otherwise; see `SKILL.md` evidence labels. All assumptions below are **Open** at Gate 1 and are resolved with the user through the linked `OQ` or validated in prototype/playtest.
+Every number in this package is a starting value unless labelled otherwise; see `SKILL.md` evidence labels. All assumptions below are **Open**: at Checkpoint 1 the user replied "Continue" to proceed with the design package but did not confirm or change these defaults. The full design package therefore uses them as assumed defaults; confirmation remains with the linked `OQ` or prototype/playtest validation. Values marked `DEC` were fixed as design decisions using these assumptions.
 
 | ASM ID | Assumption / value | Why assumed | Impact if wrong | Validation plan | Status |
 |---|---|---|---|---|---|
