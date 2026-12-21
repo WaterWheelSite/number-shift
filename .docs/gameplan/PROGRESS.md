@@ -2,16 +2,17 @@
 
 - Game slug: `number-shift`
 - Output root (absolute): `C:\Work\number-shift\.docs\gameplan\`
-- Preset: **Standard** (ASM-001; user did not confirm — OQ-003)
+- Preset: **Standard** (ASM-001; **confirmed by user 2026-12-21 — DEC-021**)
 - Repository: `https://github.com/WaterWheelSite/number-shift` (public, created 2026-12-21 — DEC-002) — local repo root `C:\Work\number-shift`
-- Mode: checkpointed (Gate 1 at Checkpoint 1 → user replied "Continue"; Gate 2–6 + Checkpoint 2/3 assessment in continuation turn)
-- Last updated: 2026-12-21 (full design package complete; Gate 4 `HOLD`, Gate 6 `HOLD`)
+- Mode: checkpointed (Gate 1 at Checkpoint 1 → user replied "Continue"; Gate 2–6 + Checkpoint 2/3 assessment in continuation turn; **user replied "Confirm defaults" → design baseline signed off, DEC-021**)
+- Last updated: 2026-12-21 (**design baseline signed off — DEC-021**; Gate 4 `HOLD`, Gate 6 `HOLD`)
 
 ## Gate checklist
 
 | Gate / batch | Status | Notes |
 |---|---|---|
 | Gate 1 — Understand (Checkpoint 1: Profile) | **Complete** (commit `6be8f47`; user replied "Continue") | `profile.md`, `module-activation.md`, registers, `GAME-DESIGN.md`, `deliverable-manifest.md` |
+| **Design baseline sign-off** | **Complete 2026-12-21 — user "Confirm defaults" (DEC-021)** | ASM-001..018 **Confirmed**; OQ-001..012 **Resolved**; RSK-011 **Closed**; 32 REQ **Confirmed (design)**; build-start gate **PASS at design** (M0 may begin) |
 | Gate 2 — Reuse audit | **Complete** | `reuse-register.csv` (22 rows: 18 NEW · 3 REUSE · 1 CONFIGURE); 13 org repos inspected via GitHub API; 0 runtime components found |
 | Gate 3 — Design Batch A — Core play and content | **Complete** | `mechanics.md` (20 MECH, 20 OBJ, 14 CTRL, 15 TUT, SYS-001..014), `reward-map.md` (24 DM), `ethics-audit.md` (36 ETH, 0 FIX), `levels.md` (24 rooms, 8 full samples, 16 compact, `room-schema/1`), `data/rooms/LVL-01-04.json`, `LVL-04-06.json`, `narrative.md` (5 CH, 35 STB, 4 MYS) |
 | Gate 3 — Design Batch B — Presentation | **Complete** | `screens-and-ui.md` (19 screens, tokens, 2.5D look, components, UI/MAP inventory), `art-assets.md` (132 AST IDs, 214 image outputs), `animation-audio.md` (138 ANM, 78 SFX base/122 files, 16 MUS, 7 HAP) |
@@ -24,10 +25,11 @@
 
 ## Next action
 
-The design package is complete at Standard depth, but **assumptions `ASM-001..018` are still Open** (the user replied "Continue", which did not confirm defaults or answer `OQ-001..012`).
-1. **User (owner):** review the package; confirm defaults or specify changes for OQ-001 (platforms), OQ-002 (business model), OQ-003 (preset), OQ-004 (controls), OQ-005 (final choice), OQ-006 (scope/team/time), OQ-007 (art approach), OQ-008 (age band), OQ-009 (languages/VO), OQ-010 (no-fail), OQ-011 (supporting cast/ending canon), OQ-012 (companion abilities: One→Solo, Two→Twin Echo, Three→Twist). Build-start gate is `HOLD` until sign-off.
-2. **Producer/legal (owner):** complete trademark/similarity search (`RSK-013`), licence verifications/assignments (`LIC-001..014`), privacy policy and regional legal review; re-check `POL-001..010` on submission day.
-3. **Build team (owner):** start M0 — create the Unity 6000.3 LTS + URP 2D project, CI skeleton and `Tools.DomainHarness`, build the 2-day greybox prototype P1/P2 (`TEMP-ASSET-001..020`), run **Round 1 playtest with 5 target players** per `test-notes.md` §4.1 and record the Gate 4 outcome in `OQ-013`. Then M2 vertical slice (Chapter 1), M3 content production (room validation in CI), M4 beta + Round 2 and full 118-test/device/a11y/perf/save/analytics passes, M5 soft launch gates, M6 launch, M7 90-day plan.
+**Design baseline signed off 2026-12-21 — user replied "Confirm defaults" (DEC-021).** All 18 assumptions are confirmed, OQ-001..012 are resolved, RSK-011 is closed, the 32 requirements are Confirmed (design), and the **build-start gate is PASS at design**. Numerical starting values are still validated through prototype/playtest; Gate 4 (`OQ-013`) and Gate 6 remain `HOLD`.
+
+1. **Build team (owner):** start **M0** — create the Unity 6000.3 LTS + URP 2D project, CI skeleton and `Tools.DomainHarness`, build the 2-day greybox prototype P1/P2 (`TEMP-ASSET-001..020`), run **Round 1 playtest with 5 target players** per `test-notes.md` §4.1 and record the Gate 4 outcome in `OQ-013`. Then M2 vertical slice (Chapter 1), M3 content production (room validation in CI), M4 beta + Round 2 and full 118-test/device/a11y/perf/save/analytics passes, M5 soft launch gates, M6 launch, M7 90-day plan.
+2. **Producer/legal (owner):** complete trademark/similarity search (`RSK-013`), licence verifications/assignments (`LIC-001..014`), privacy policy, age ratings and regional legal review; create store accounts and support email; re-check `POL-001..010` on submission day.
+3. **Designer (owner):** support M0/M2 with content validation, hint/tutorial tuning and playtest analysis; any scope change goes through `registers/decision-log.md` and re-runs affected requirements/tests.
 
 ## Module activation summary
 
@@ -39,11 +41,11 @@ The design package is complete at Standard depth, but **assumptions `ASM-001..01
 
 | Register / family | Count |
 |---|---|
-| REQ | 32 (`REQ-001..REQ-032`, all **Specified (design)**; 0 Verified) |
-| ASM | 18 (`ASM-001..ASM-018`, all **Open** — unconfirmed design defaults) |
-| OQ | 13 (`OQ-001..OQ-012` user decisions **Open**; `OQ-013` prototype evidence **Open**) |
-| DEC | 20 (`DEC-001..DEC-020`) |
-| RSK | 14 (`RSK-001..RSK-014`, all **Open** with mitigations active) |
+| REQ | 32 (`REQ-001..REQ-032`, all **Confirmed (design)** by DEC-021; 0 Verified) |
+| ASM | 18 (`ASM-001..ASM-018`, all **Confirmed by user 2026-12-21 — DEC-021**) |
+| OQ | 13 (`OQ-001..OQ-012` **Resolved** by DEC-021; `OQ-013` prototype evidence **Open**) |
+| DEC | 21 (`DEC-001..DEC-021`) |
+| RSK | 14 (`RSK-001..RSK-014`: 13 **Open** with mitigations active; `RSK-011` **Closed** by DEC-021) |
 | POL | 10 (`POL-001..POL-010`, checked 2026-12-21 HTTP 200; re-verify 2027-03-21/submission) |
 | LIC | 14 (`LIC-001..LIC-014`; verifications/assignments pending where noted) |
 | ETH | 36 rows, all PASS at design; 0 open FIX; build verification `HOLD` |
@@ -73,7 +75,7 @@ Repo root: `README.md`, `.gitignore`
 
 ## Final evidence status
 
-- Design package: complete at Standard depth (Gate 1, 2, 3, 5 PASS; DEC-020). No claim of user sign-off on defaults; all assumptions open.
+- Design package: complete at Standard depth (Gate 1, 2, 3, 5 PASS at design; DEC-020) and **design baseline signed off by the user on 2026-12-21 ("Confirm defaults" — DEC-021): ASM-001..018 Confirmed, OQ-001..012 Resolved, RSK-011 Closed, requirements Confirmed (design), build-start gate PASS at design**.
 - Prototype/build/tests: none exist. Gate 4 = `HOLD — awaiting prototype test results` (OQ-013); 0/118 TCs executed; domain harness/solver not run; no profiling/soak; no assets produced; no playtests.
 - Release/legal: Gate 6 = `HOLD — verification pending` (11 items in `test-notes.md` §6.2; policy re-check, age ratings, privacy policy URL, trademark/similarity search, licence assignments, legal sign-off all pending).
 - Only truthful evidence states are used: `FACT-USER` (brief), `FACT-PROJECT` (org repo inspection 2026-12-21, policy URL checks 2026-12-21), `ASM`/design defaults, `DEC` decisions, `OQ`/`RSK` open items. No `MEASURED` claims exist yet.

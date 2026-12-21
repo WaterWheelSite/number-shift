@@ -2,9 +2,9 @@
 
 Every entity ID in the package, its owning file and status (`Planned` / `Specified` / `Tested` / `Blocked`). ID formats are owned by the module that defines the entity; every ID is assigned explicitly and no placeholder IDs are used. Updated after every gate/batch.
 
-Snapshot: final design package (Gate 1 + Gate 2 + Gate 3 + Gate 5 + Gate 6 assessment), 2026-12-21 · Package version 1.0.0.
+Snapshot: design baseline signed off (Gate 1 + Gate 2 + Gate 3 + Gate 5 + user sign-off DEC-021), 2026-12-21 · Package version 1.0.1.
 
-**Global status:** All design IDs are `Specified` (defined in owning files, consistent across package). **No ID is `Tested`** — no build or test run exists (`HOLD`). `TEMP-ASSET-*` exist only in the prototype plan. `Planned` appears only where a verification artefact (POL/LIC legal review, build outputs) is still pending; those are marked in the owning register.
+**Global status:** All design IDs are `Specified` (defined in owning files, consistent across package), and the requirements/assumptions baseline is **Confirmed (design)** by the user's "Confirm defaults" sign-off on 2026-12-21 (DEC-021). **No ID is `Tested`** — no build or test run exists (`HOLD`). `TEMP-ASSET-*` exist only in the prototype plan. `Planned` appears only where a verification artefact (POL/LIC legal review, build outputs) is still pending; those are marked in the owning register.
 
 ### 1. Chapters, characters and rooms
 
@@ -91,14 +91,14 @@ Snapshot: final design package (Gate 1 + Gate 2 + Gate 3 + Gate 5 + Gate 6 asses
 
 | Family | Count | IDs | Owning file | Status |
 |---|---|---|---|---|
-| Requirements | 32 | `REQ-001`, `REQ-002`, `REQ-003`, `REQ-004`, `REQ-005`, `REQ-006`, `REQ-007`, `REQ-008`, `REQ-009`, `REQ-010`, `REQ-011`, `REQ-012`, `REQ-013`, `REQ-014`, `REQ-015`, `REQ-016`, `REQ-017`, `REQ-018`, `REQ-019`, `REQ-020`, `REQ-021`, `REQ-022`, `REQ-023`, `REQ-024`, `REQ-025`, `REQ-026`, `REQ-027`, `REQ-028`, `REQ-029`, `REQ-030`, `REQ-031`, `REQ-032` | registers/requirements.md | Specified (design); not Verified |
-| Assumptions | 18 | `ASM-001`, `ASM-002`, `ASM-003`, `ASM-004`, `ASM-005`, `ASM-006`, `ASM-007`, `ASM-008`, `ASM-009`, `ASM-010`, `ASM-011`, `ASM-012`, `ASM-013`, `ASM-014`, `ASM-015`, `ASM-016`, `ASM-017`, `ASM-018` | registers/assumptions.md | Open (unconfirmed; used as design defaults) |
-| Decisions | 20 | `DEC-001`, `DEC-002`, `DEC-003`, `DEC-004`, `DEC-005`, `DEC-006`, `DEC-007`, `DEC-008`, `DEC-009`, `DEC-010`, `DEC-011`, `DEC-012`, `DEC-013`, `DEC-014`, `DEC-015`, `DEC-016`, `DEC-017`, `DEC-018`, `DEC-019`, `DEC-020` | registers/decision-log.md | Recorded |
-| Open questions | 13 | `OQ-001`, `OQ-002`, `OQ-003`, `OQ-004`, `OQ-005`, `OQ-006`, `OQ-007`, `OQ-008`, `OQ-009`, `OQ-010`, `OQ-011`, `OQ-012`, `OQ-013` | registers/open-questions.md | Open (OQ-001..012 user confirmation, OQ-013 prototype evidence) |
-| Risks | 14 | `RSK-001`, `RSK-002`, `RSK-003`, `RSK-004`, `RSK-005`, `RSK-006`, `RSK-007`, `RSK-008`, `RSK-009`, `RSK-010`, `RSK-011`, `RSK-012`, `RSK-013`, `RSK-014` | registers/risk-register.md | Open with mitigations active |
+| Requirements | 32 | `REQ-001`, `REQ-002`, `REQ-003`, `REQ-004`, `REQ-005`, `REQ-006`, `REQ-007`, `REQ-008`, `REQ-009`, `REQ-010`, `REQ-011`, `REQ-012`, `REQ-013`, `REQ-014`, `REQ-015`, `REQ-016`, `REQ-017`, `REQ-018`, `REQ-019`, `REQ-020`, `REQ-021`, `REQ-022`, `REQ-023`, `REQ-024`, `REQ-025`, `REQ-026`, `REQ-027`, `REQ-028`, `REQ-029`, `REQ-030`, `REQ-031`, `REQ-032` | registers/requirements.md | Confirmed (design) by DEC-021; not Verified |
+| Assumptions | 18 | `ASM-001`, `ASM-002`, `ASM-003`, `ASM-004`, `ASM-005`, `ASM-006`, `ASM-007`, `ASM-008`, `ASM-009`, `ASM-010`, `ASM-011`, `ASM-012`, `ASM-013`, `ASM-014`, `ASM-015`, `ASM-016`, `ASM-017`, `ASM-018` | registers/assumptions.md | Confirmed by user 2026-12-21 (DEC-021) |
+| Decisions | 21 | `DEC-001`, `DEC-002`, `DEC-003`, `DEC-004`, `DEC-005`, `DEC-006`, `DEC-007`, `DEC-008`, `DEC-009`, `DEC-010`, `DEC-011`, `DEC-012`, `DEC-013`, `DEC-014`, `DEC-015`, `DEC-016`, `DEC-017`, `DEC-018`, `DEC-019`, `DEC-020`, `DEC-021` | registers/decision-log.md | Recorded (DEC-021 = design-baseline sign-off) |
+| Open questions | 13 | `OQ-001`, `OQ-002`, `OQ-003`, `OQ-004`, `OQ-005`, `OQ-006`, `OQ-007`, `OQ-008`, `OQ-009`, `OQ-010`, `OQ-011`, `OQ-012`, `OQ-013` | registers/open-questions.md | OQ-001..012 Resolved (DEC-021); OQ-013 Open (prototype evidence) |
+| Risks | 14 | `RSK-001`, `RSK-002`, `RSK-003`, `RSK-004`, `RSK-005`, `RSK-006`, `RSK-007`, `RSK-008`, `RSK-009`, `RSK-010`, `RSK-011`, `RSK-012`, `RSK-013`, `RSK-014` | registers/risk-register.md | 13 Open with mitigations active; RSK-011 Closed (DEC-021) |
 | Policy rows | 10 | `POL-001`, `POL-002`, `POL-003`, `POL-004`, `POL-005`, `POL-006`, `POL-007`, `POL-008`, `POL-009`, `POL-010` | registers/policy-register.md | Checked 2026-12-21 (HTTP 200); legal re-verify pending |
 | Licence rows | 14 | `LIC-001`, `LIC-002`, `LIC-003`, `LIC-004`, `LIC-005`, `LIC-006`, `LIC-007`, `LIC-008`, `LIC-009`, `LIC-010`, `LIC-011`, `LIC-012`, `LIC-013`, `LIC-014` | release-legal.md §5.4 | Planned/verified pending where noted |
-| Traceability rows | 1 | `170 entity rows in registers/traceability.csv` | registers/traceability.csv | Specified; Tested never claimed |
+| Traceability rows | 170 | `170 entity rows in registers/traceability.csv` | registers/traceability.csv | Specified; Tested never claimed |
 
 ### 9. Entity families not present (recorded so no ID family is silently missing)
 
@@ -114,4 +114,4 @@ Snapshot: final design package (Gate 1 + Gate 2 + Gate 3 + Gate 5 + Gate 6 asses
 - SFX 78 base = UI 15 + MAP 3 + OBJ 27 + CHAR 19 + VFX 12 + TUT 2; variant files 122. MUS 16. HAP 7.
 - asset-engine generated outputs 352 = 194 AST outputs + 20 sheets + 122 SFX files + 16 MUS. Procedural rows 118; source-only 8 (2 fonts + 6 screenshots).
 - Test cases 118 = UI 14 + INP 5 + GP 26 + DAT 3 + TUT 4 + SAV 6 + PRG 4 + PLT 4 + ERR 1 + ANI 8 + AUD 12 + A11Y 15 + ANL 6 + ETH 3 + PRF 6 + BLD 1.
-- Registers: REQ 32, ASM 18, DEC 20, OQ 13, RSK 14, POL 10, LIC 14.
+- Registers: REQ 32, ASM 18, DEC 21, OQ 13 (12 Resolved, 1 Open), RSK 14 (13 Open, 1 Closed), POL 10, LIC 14.

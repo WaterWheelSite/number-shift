@@ -10,7 +10,7 @@ Profile version: 1.0 (Gate 1) · Date: 2026-12-21
 - Source material / reference: User brief "Number Shift — The World Between Numbers" (FACT-USER, 2026-12-21). No other source material supplied.
 - Repository: `https://github.com/WaterWheelSite/number-shift` (public, branch `main`, created 2026-12-21; DEC-002). A search of all 76 WaterWheelSite repositories found no existing Number Shift repo (FACT-PROJECT).
 - Profile version: 1.0
-- Status: Gate 1 profile complete (2026-12-21); full Standard design package completed 2026-12-21 (Gates 2, 3, 5 at design; Gate 4/6 `HOLD`). Assumptions `ASM-001..018` remain Open — see `PROGRESS.md`.
+- Status: Gate 1 profile complete (2026-12-21); full Standard design package completed 2026-12-21 (Gates 2, 3, 5 at design; Gate 4/6 `HOLD`). **Design baseline signed off by user 2026-12-21 ("Confirm defaults", DEC-021): `ASM-001..018` Confirmed, `OQ-001..012` Resolved, `RSK-011` Closed, build-start gate PASS at design** — see `PROGRESS.md`.
 
 ## Experience
 
@@ -56,7 +56,7 @@ Profile version: 1.0 (Gate 1) · Date: 2026-12-21
 | Input | touch; mouse + keyboard; gamepad optional later | ASM-002 |
 | Business model | premium one-off purchase; no ads, no IAP, no live ops | ASM-003 (OQ-002) |
 | Production scale | small team, 24 rooms, 14–18 weeks to content-complete | ASM-005, ASM-014 |
-| Preset (Prototype / Standard / Full) | **Standard** | ASM-001 (OQ-003) |
+| Preset (Prototype / Standard / Full) | **Standard** | ASM-001; confirmed by user 2026-12-21 (DEC-021) |
 
 ## Audience and constraints
 - Intended audience / age band: 13+ teen and adult puzzle-adventure players; family-safe content; reading age 11+ (ASM-004; OQ-008).
@@ -75,7 +75,7 @@ Profile version: 1.0 (Gate 1) · Date: 2026-12-21
 - **Largest design risk:** value-shifting collapses into arithmetic busywork, or too many plaque/law types make cause and effect opaque; 2.5D depth could also blur what is walkable (RSK-001, RSK-002, RSK-003).
 - **Largest technical risk:** a deterministic solver and simulation over live geometry, moving Shuttles, pulse gates, companion gifts and safe-revert, while holding 60 FPS with glow and reconstruction VFX on low-end mobile (RSK-005, RSK-006).
 - **Assumptions (`ASM`):** ASM-001..ASM-018 (`registers/assumptions.md`).
-- **Open questions (`OQ`):** OQ-001..OQ-013 (`registers/open-questions.md`).
+- **Open questions (`OQ`):** OQ-001..OQ-012 **Resolved** by user confirmation of defaults 2026-12-21 (DEC-021); **OQ-013** (prototype test results) remains Open (`registers/open-questions.md`).
 
 Key assumptions summary:
 - ASM-001 Standard preset · ASM-002 mobile landscape + desktop · ASM-003 premium one-off · ASM-004 audience 13+ · ASM-005 4 chapters × 6 rooms = 24 · ASM-006 session 10–20 min · ASM-007 untimed, no-fail · ASM-008 deterministic 28×13 grid/state model · ASM-009 values 0–18 with law-family shapes · ASM-010 hybrid walk + direct value manipulation · ASM-011 binary final choice with two epilogues · ASM-012 no voice-over · ASM-013 English-only launch · ASM-014 small team, 14–18 weeks · ASM-015 hybrid soft-3D-look sprites on layered 2.5D stage · ASM-016 companion gift unlock order · ASM-017 free 3-tier hints + 120 s auto-assist · ASM-018 haptics off by default, full sound-off/reduced-motion support.

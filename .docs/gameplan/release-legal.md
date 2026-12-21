@@ -126,7 +126,7 @@ No revenue, sales, retention or ROI projections are made or guaranteed (`referen
 - Design baseline signed off: `GAME-DESIGN.md` accepted; assumptions OQ-001/002/003/004/005/006/007/008/009/010/011/012 either confirmed or explicitly accepted as defaults by the user.
 - P0/P1 design gaps closed: ethics audit 0 FIX; requirements 32 Confirmed; traceability 170 rows specified; asset-engine coverage PASS.
 - Prototype pass criteria agreed (`test-notes.md` §4.1).
-- **Current status:** design package complete at Standard level; **build-start gate = `HOLD`** pending user sign-off of assumptions (`ASM-001..018` remain Open) and M0 evidence. Any scope change after sign-off goes to `registers/decision-log.md` and re-runs affected requirements/tests.
+- **Current status:** design package complete at Standard level and **design baseline signed off by the user on 2026-12-21 ("Confirm defaults" — DEC-021)**: `ASM-001..018` Confirmed, `OQ-001..012` Resolved, `RSK-011` Closed, 32 requirements Confirmed (design), **build-start gate PASS at design — M0 may begin**. Gate 4 (`OQ-013`) and Gate 6 remain `HOLD` pending build/playtest, legal, licence, policy and release-build evidence. Any scope change after sign-off goes to `registers/decision-log.md` and re-runs affected requirements/tests.
 
 ---
 
@@ -285,8 +285,8 @@ Ethics Audit `ethics-audit.md`: **36/36 rows PASS at design, 0 open FIX**; Thank
 
 | Role | Name | Decision | Date | Exceptions with owner |
 |---|---|---|---|---|
-| Designer / product owner | — (unassigned) | Pending | — | Design baseline drafted; assumptions `ASM-001..018` open pending user confirmation |
-| Unity developer | — (unassigned) | Pending | — | No build/measurement yet (HOLD) |
+| Designer / product owner (user) | User | **Design baseline signed off — "Confirm defaults"** | 2026-12-21 | `ASM-001..018` Confirmed, `OQ-001..012` Resolved, `RSK-011` Closed (DEC-021); build-start gate PASS at design; numerical values still validated in prototype/playtest |
+| Unity developer | — (unassigned) | Pending | — | No build/measurement yet (HOLD); M0 may begin |
 | Art lead | — (unassigned) | Pending | — | Assets not produced yet |
 | Audio designer | — (unassigned) | Pending | — | Tracks/SFX not produced yet |
 | QA / playtest lead | — (unassigned) | Pending | — | 0/118 tests executed (HOLD) |

@@ -229,11 +229,11 @@ Smoke list every build; full suite before beta and release candidate; playtest r
 
 ### 6.1 Gate 4 — Prototype result (Checkpoint 3)
 
-**Outcome: `HOLD — awaiting prototype test results`.** No greybox build and no playtest session has been conducted; therefore no threshold can be reported as met. `OQ-013` remains open (owner: user/QA lead). The protocol and thresholds in §4.1 are ready for the team. This `HOLD` does not block the design package; it blocks Gate 6 release readiness.
+**Outcome: `HOLD — awaiting prototype test results`.** No greybox build and no playtest session has been conducted; therefore no threshold can be reported as met. `OQ-013` remains open (owner: user/QA lead). The protocol and thresholds in §4.1 are ready for the team. This `HOLD` does not block the design package (design baseline signed off 2026-12-21, DEC-021 — M0 may begin); it blocks Gate 6 release readiness.
 
 ### 6.2 Gate 6 — Release readiness and verification pending
 
-**Outcome: `HOLD — verification pending`.** Design-stage checks that pass now: Deliverable Manifest items Written or `N/A — reason`; 18 active modules specified; Ethics Audit 36/36 PASS at design with 0 open FIX; traceability 170 rows all `Specified`; asset-engine coverage PASS (352 generated outputs + procedural/source-only rows, 0 missing prompts); ID registry resolve audit PASS. **Not yet verified (owner: build team/QA/producer/legal):**
+**Outcome: `HOLD — verification pending`.** **Design baseline signed off 2026-12-21 by the user ("Confirm defaults" — DEC-021):** `ASM-001..018` Confirmed, `OQ-001..012` Resolved, `RSK-011` Closed, 32 requirements Confirmed (design), build-start gate PASS at design. Design-stage checks that pass now: Deliverable Manifest items Written or `N/A — reason`; 18 active modules specified; Ethics Audit 36/36 PASS at design with 0 open FIX; traceability 170 rows all `Specified`; asset-engine coverage PASS (352 generated outputs + procedural/source-only rows, 0 missing prompts); ID registry resolve audit PASS. **Not yet verified (owner: build team/QA/producer/legal):**
 
 | # | Verification item | Owner | Evidence required | Status |
 |---|---|---|---|---|
